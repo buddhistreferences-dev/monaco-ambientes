@@ -1,0 +1,1398 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mônaco Ambientes | Marcenaria planejada em Juiz de Fora</title>
+<meta name="description" content="Mônaco Ambientes: marcenaria planejada em Juiz de Fora. Projeto, fabricação própria e montagem de cozinhas, dormitórios, salas, banheiros, home office e espaços comerciais sob medida.">
+<meta name="theme-color" content="#1B1715">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Mônaco Ambientes">
+<meta property="og:title" content="Mônaco Ambientes | Marcenaria planejada em Juiz de Fora">
+<meta property="og:description" content="Mônaco Ambientes: marcenaria planejada em Juiz de Fora. Projeto, fabricação própria e montagem de cozinhas, dormitórios, salas, banheiros, home office e espaços comerciais sob medida.">
+<link rel="icon" type="image/png" href="favicon.png">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<link rel="preload" as="image" href="img/logo.webp" type="image/webp">
+<link rel="preload" as="image" href="img/f39.webp" imagesrcset="img/f39-s.webp 720w, img/f39.webp 1800w" imagesizes="100vw" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@200;300;400&display=swap">
+<style>
+/* Layout: editorial de móveis planejados (ref. Italínea + Todeschini). Fotos de ponta a ponta, títulos finos em caixa alta sobre foto,
+   títulos de seção em dois pesos, botão pílula com seta. Motion: cortina entre páginas, palavras que sobem de uma máscara,
+   fotos que abrem como cortina + paralaxe, ambientes deslizando na horizontal com a rolagem. Tema claro único, como as referências. */
+:root{
+  color-scheme:light;
+  --bg:#FFFFFF;
+  --soft:#F4F1ED;
+  --ink:#26201D;
+  --ink-2:#5F5751;
+  --muted:#ADA49C;
+  --line:#E6E0D9;
+  --dark:#1B1715;
+  --accent:#9A7550;
+  --white:#FFFFFF;
+  --font:"Jost","Avenir Next","Century Gothic","Segoe UI",sans-serif;
+  --wrap:1240px;
+  --gut:max(16px,env(safe-area-inset-left,0px));
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink-2);font-family:var(--font);font-weight:300;font-size:17px;line-height:1.65;overflow-x:hidden;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:90;background:var(--dark)}
+html.lenis,html.lenis body{height:auto}
+.lenis.lenis-smooth{scroll-behavior:auto!important}
+.wrap{max-width:var(--wrap);margin-inline:auto}
+.bleed{margin-inline:calc(-1*max(16px,env(safe-area-inset-left,0px)))}
+.bleed>.wrap,.bleed .pad{padding-inline:var(--gut)}
+h1,h2,h3,h4{font-family:var(--font);margin:0;line-height:1.12;color:var(--ink);font-weight:300}
+p{margin:0}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+::selection{background:var(--accent);color:#fff}
+
+/* palavras que sobem de uma máscara */
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.wi{display:inline-block;will-change:transform}
+
+.duo{font-size:clamp(2rem,4vw,3.4rem);font-weight:300;color:var(--muted);letter-spacing:-.025em;text-wrap:balance;max-width:20ch}
+.duo strong{font-weight:400;color:var(--ink)}
+.kicker{display:inline-flex;align-items:center;gap:14px;font-size:.76rem;font-weight:400;letter-spacing:.34em;text-transform:uppercase;color:var(--accent)}
+.kicker::before{content:"";width:28px;height:1px;background:currentColor}
+.lead{font-size:1.14rem;max-width:58ch}
+
+/* Botões */
+.btn{display:inline-flex;align-items:center;gap:14px;font:400 .8rem var(--font);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;white-space:nowrap;
+  background:var(--ink);color:var(--white);padding:8px 8px 8px 24px;border-radius:100px;border:0;cursor:pointer;position:relative;overflow:hidden;isolation:isolate;transition:color .4s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;background:var(--accent);transform:translateY(101%);border-radius:inherit;transition:transform .5s var(--ease);z-index:-1}
+.btn:hover::before{transform:none}
+.btn .ar{width:32px;height:32px;border-radius:50%;background:var(--white);color:var(--ink);display:grid;place-items:center;transition:transform .5s var(--ease)}
+.btn .ar svg{width:14px;height:14px}
+.btn:hover .ar{transform:rotate(45deg)}
+.btn.light{background:var(--white);color:var(--ink)}
+.btn.light .ar{background:var(--ink);color:var(--white)}
+.btn.light:hover{color:var(--white)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.btn.ghost:hover{color:var(--white);box-shadow:none}
+.more{display:inline-flex;align-items:center;gap:16px;font-size:.78rem;font-weight:400;letter-spacing:.38em;text-transform:uppercase;text-decoration:none;color:inherit}
+.more i{display:block;width:64px;height:1px;background:currentColor;transform-origin:left;transition:transform .5s var(--ease)}
+.more:hover i{transform:scaleX(1.6)}
+
+/* Cortina de transição / abertura */
+.curtain{position:fixed;inset:0;z-index:100;background:var(--dark);display:grid;place-items:center;pointer-events:none;transform:translateY(100%)}
+.curtain.boot{transform:none}
+.curtain .lg{color:var(--white);text-align:center;line-height:1}
+.curtain .lg .logo-img{width:clamp(200px,30vw,300px)}
+.curtain .bar{position:absolute;left:50%;bottom:18%;width:120px;height:1px;background:rgba(255,255,255,.2);transform:translateX(-50%);overflow:hidden}
+.curtain .bar i{display:block;height:100%;background:var(--white);transform:scaleX(0);transform-origin:left}
+
+/* Cabeçalho */
+.top{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:60;color:var(--white);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  transition:background .5s var(--ease),color .5s var(--ease),transform .6s var(--ease),box-shadow .5s}
+.top .wrap{display:flex;align-items:center;gap:28px;height:88px}
+.top.solid{background:var(--bg);color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.top.hide{transform:translateY(-110%)}
+.logo{display:flex;text-decoration:none;line-height:1;flex:none}
+/* a logo é usada como máscara: assim ela fica branca sobre as fotos e escura sobre o fundo branco */
+.logo-img{display:block;width:136px;aspect-ratio:600/268;background:currentColor;-webkit-mask:url(img/logo.webp) center/contain no-repeat;mask:url(img/logo.webp) center/contain no-repeat}
+footer .logo-img{width:150px;color:#fff}
+nav.main{display:flex;align-items:center;gap:8px;margin-left:auto}
+nav.main .lnk{font-size:.98rem;font-weight:400;text-decoration:none;padding:10px 12px;position:relative;background:none;border:0;color:inherit;font-family:inherit;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+nav.main .lnk::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+nav.main .lnk:hover::after,nav.main .lnk[aria-current="page"]::after{transform:scaleX(1);transform-origin:left}
+nav.main .lnk svg{width:10px;height:10px;transition:transform .4s var(--ease)}
+.mega-open nav.main .lnk.amb svg{transform:rotate(180deg)}
+nav.main .btn{margin-left:12px}
+.top:not(.solid) nav.main .btn{background:var(--white);color:var(--ink)}
+.top:not(.solid) nav.main .btn .ar{background:var(--ink);color:var(--white)}
+.top:not(.solid) nav.main .btn:hover{color:var(--white)}
+.burger{display:none;margin-left:auto;width:44px;height:44px;background:none;border:0;color:inherit;cursor:pointer;position:relative}
+.burger i{position:absolute;left:10px;right:10px;height:1.5px;background:currentColor;transition:transform .5s var(--ease),top .5s var(--ease)}
+.burger i:nth-child(1){top:17px}.burger i:nth-child(2){top:26px}
+.nav-open .burger i:nth-child(1){top:21px;transform:rotate(45deg)}
+.nav-open .burger i:nth-child(2){top:21px;transform:rotate(-45deg)}
+
+/* Mega-menu de ambientes (Italínea) */
+.mega{position:fixed;left:0;right:0;top:calc(88px + env(safe-area-inset-top,0px));z-index:55;background:var(--bg);color:var(--ink);
+  clip-path:inset(0 0 100% 0);transition:clip-path .7s var(--ease);box-shadow:0 30px 60px rgba(27,23,21,.12)}
+.mega-open .mega{clip-path:inset(0 0 0 0)}
+.mega .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;padding:44px var(--gut) 52px}
+.mega ul{list-style:none;margin:0;padding:0;display:grid}
+.mega li a{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;
+  font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);transition:color .3s,padding .5s var(--ease)}
+.mega li a:hover,.mega li a.on{color:var(--ink);padding-left:12px}
+.mega li a span{opacity:0;transition:opacity .3s}
+.mega li a.on span{opacity:1}
+.mega .pv{position:relative;border-radius:6px;overflow:hidden;aspect-ratio:16/11;background:var(--soft)}
+.mega .pv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.08);transition:opacity .6s var(--ease),transform 1.2s var(--ease)}
+.mega .pv img.on{opacity:1;transform:none}
+.mega .pv p{position:absolute;left:24px;bottom:20px;z-index:2;color:#fff;max-width:36ch;font-size:.98rem}
+.mega .pv::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,16,14,.6),transparent 50%)}
+
+@media (max-width:1023px){
+  .burger{display:block}
+  nav.main{position:fixed;inset:0;z-index:58;background:var(--dark);color:var(--white);flex-direction:column;align-items:stretch;gap:0;margin:0;
+    padding:calc(110px + env(safe-area-inset-top,0px)) max(24px,env(safe-area-inset-left,0px)) 40px;clip-path:inset(0 0 100% 0);transition:clip-path .8s var(--ease);overflow:auto}
+  .nav-open nav.main{clip-path:inset(0 0 0 0)}
+  .nav-open .top{color:var(--white)!important;background:transparent!important;box-shadow:none!important}
+  nav.main .lnk{font-size:1.9rem;font-weight:200;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);justify-content:space-between}
+  nav.main .lnk::after{display:none}
+  .msub{display:grid;padding:6px 0 10px 4px}
+  .msub a{color:rgba(255,255,255,.6);text-decoration:none;padding:6px 0;font-size:1.05rem}
+  nav.main .btn{margin:28px 0 0;align-self:flex-start;background:var(--white)!important;color:var(--ink)!important}
+  .mega{display:none}
+  .logo,.burger{position:relative;z-index:59}
+}
+@media (min-width:1024px){.msub{display:none}}
+
+/* HERO */
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;max-height:980px;overflow:hidden;background:var(--dark);color:var(--white)}
+.hero .slide{position:absolute;inset:0;clip-path:inset(0 0 0 100%)}
+.hero .slide.on{clip-path:inset(0 0 0 0);z-index:2}
+.hero .slide .img{position:absolute;inset:-6% 0;will-change:transform}
+.hero .slide img{width:100%;height:100%;object-fit:cover}
+.hero .slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,14,12,.66),rgba(18,14,12,.18) 60%,rgba(18,14,12,.08)),linear-gradient(0deg,rgba(18,14,12,.45),transparent 45%)}
+.hero .cap{position:absolute;inset:0;z-index:3;display:flex;align-items:center;pointer-events:none}
+.hero .cap .wrap{width:100%;padding-inline:var(--gut)}
+.hero .txt{display:grid;gap:26px;justify-items:start;max-width:940px;pointer-events:auto}
+.hero .txt[hidden]{display:none!important}
+.hero h1{color:var(--white);font-weight:200;font-size:clamp(2.1rem,5.6vw,4.9rem);letter-spacing:.12em;text-transform:uppercase;line-height:1.08;text-wrap:balance}
+.hero .txt p{font-size:1.18rem;max-width:42ch;opacity:.9}
+.hero .kicker{color:#E8D6C2}
+.hero-ui{position:absolute;z-index:4;left:0;right:0;bottom:36px}
+.hero-ui .wrap{display:flex;justify-content:space-between;align-items:end;gap:20px;padding-inline:var(--gut)}
+.hero-dots{display:flex;gap:14px;align-items:center}
+.hero-dots button{background:none;border:0;padding:8px 0;cursor:pointer;color:rgba(255,255,255,.55);font:400 .78rem var(--font);letter-spacing:.2em;display:grid;gap:8px;text-align:left;width:120px}
+.hero-dots button.on{color:#fff}
+.hero-dots button i{display:block;height:1px;background:rgba(255,255,255,.3);position:relative;overflow:hidden}
+.hero-dots button i::after{content:"";position:absolute;inset:0;background:#fff;transform:scaleX(var(--p,0));transform-origin:left}
+.scroll-hint{display:flex;align-items:center;gap:14px;font-size:.72rem;letter-spacing:.36em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.scroll-hint i{width:1px;height:48px;background:rgba(255,255,255,.3);position:relative;overflow:hidden}
+.scroll-hint i::after{content:"";position:absolute;left:0;right:0;top:-50%;height:50%;background:#fff;animation:drip 2s var(--ease) infinite}
+@keyframes drip{to{top:100%}}
+@media (max-width:640px){.hero-dots button{width:64px}.hero-dots button span{display:none}.scroll-hint span{display:none}}
+
+/* BANNER de página */
+.banner{position:relative;height:clamp(380px,62vh,600px);color:var(--white);background:var(--dark);overflow:hidden}
+.banner .img{position:absolute;inset:-8% 0}
+.banner img{width:100%;height:100%;object-fit:cover}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,14,12,.66),rgba(18,14,12,.15)),linear-gradient(0deg,rgba(18,14,12,.4),transparent 50%)}
+.banner .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;gap:14px;padding:0 var(--gut) 64px}
+.banner h1{color:var(--white);font-weight:200;font-size:clamp(2.4rem,6vw,5rem);letter-spacing:.1em;text-transform:uppercase}
+.banner p{font-size:1.12rem;opacity:.9;max-width:48ch}
+.crumb{display:flex;gap:14px;align-items:center;font-size:.92rem;padding-block:26px;color:var(--ink);letter-spacing:.04em}
+.crumb a{text-decoration:none;color:var(--ink-2)}
+.crumb a:hover{color:var(--ink)}
+.crumb span[aria-hidden]{color:var(--accent)}
+
+/* Seções */
+section{padding-block:clamp(80px,11vw,150px)}
+.soft{background:var(--soft)}
+.reveal-img{overflow:hidden;border-radius:6px;position:relative;background:var(--soft)}
+.reveal-img img{width:100%;height:100%;object-fit:cover;will-change:transform}
+
+.intro{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(40px,7vw,110px);align-items:end}
+.intro .txt{display:grid;gap:30px;justify-items:start;min-width:0}
+.intro .side{display:grid;gap:30px;min-width:0}
+.intro .side .reveal-img{aspect-ratio:3/4}
+.intro .side p{font-size:.98rem}
+@media (max-width:900px){.intro{grid-template-columns:1fr}.intro .side .reveal-img{aspect-ratio:4/3}}
+
+/* faixa de texto correndo */
+.marquee{overflow:hidden;padding-block:34px;border-block:1px solid var(--line);white-space:nowrap}
+.marquee .mq-row{display:inline-flex;gap:56px;animation:mq 38s linear infinite;padding-right:56px}
+.marquee span{font-size:clamp(1.8rem,4.5vw,3.6rem);font-weight:200;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);display:inline-flex;align-items:center;gap:56px}
+.marquee span::after{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent)}
+.marquee span:nth-child(even){color:var(--muted)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+.feat{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:64px}
+.feat>div{padding:44px 36px 44px 0;display:grid;gap:16px;align-content:start;border-bottom:1px solid var(--line)}
+.feat>div:not(:nth-child(3n+1)){padding-left:36px;border-left:1px solid var(--line)}
+.feat svg{width:44px;height:44px;stroke:var(--accent);fill:none;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.feat h3{font-weight:400;font-size:1.22rem}
+.feat p{font-size:.98rem}
+@media (max-width:900px){.feat{grid-template-columns:1fr 1fr}.feat>div{padding:32px 20px!important;border-left:0!important}.feat>div:nth-child(even){border-left:1px solid var(--line)!important}}
+@media (max-width:540px){.feat{grid-template-columns:1fr}.feat>div{padding:28px 0!important;border-left:0!important}}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.split>*{min-width:0}
+.split .txt{display:grid;gap:26px;justify-items:start}
+.split .reveal-img{aspect-ratio:4/5}
+@media (max-width:900px){.split{grid-template-columns:1fr}.split .reveal-img{aspect-ratio:4/3}}
+
+/* Ambientes na horizontal */
+.hs{background:var(--soft);overflow:hidden}
+.hs-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;padding-top:clamp(64px,9vh,120px)}
+.hs-count{font-size:.85rem;letter-spacing:.3em;color:var(--ink-2);display:flex;align-items:center;gap:14px;font-variant-numeric:tabular-nums}
+.hs-count i{width:120px;height:1px;background:var(--line);position:relative;overflow:hidden}
+.hs-count i b{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(.14)}
+.hs-track{display:flex;gap:28px;padding:clamp(28px,5vh,56px) var(--gut) clamp(64px,9vh,120px);padding-left:max(var(--gut),calc((100vw - var(--wrap))/2 + 16px));will-change:transform}
+.hs-card{flex:none;width:clamp(250px,min(28vw,48vh),420px);text-decoration:none;color:inherit;display:grid;gap:18px}
+.hs-card .reveal-img{aspect-ratio:3/4}
+.hs-card .reveal-img img{transition:transform 1.2s var(--ease)}
+.hs-card:hover .reveal-img img{transform:scale(1.06)}
+.hs-card .meta{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.hs-card h3{font-size:1.5rem;font-weight:300}
+.hs-card .n{font-size:.8rem;letter-spacing:.2em;color:var(--accent);font-variant-numeric:tabular-nums}
+.hs-card p{font-size:.95rem}
+.hs-card.end{display:grid;place-items:center;align-content:center;gap:22px;border:1px solid var(--line);border-radius:6px;padding:40px;text-align:center;aspect-ratio:3/4;align-self:start}
+.hs-card.end h3{font-size:1.7rem}
+@media (max-width:1023px){.hs-track{overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-left:var(--gut)}.hs-track::-webkit-scrollbar{display:none}.hs-card{scroll-snap-align:start;width:min(78vw,340px)}}
+
+/* Comparativo */
+.compare{position:relative;color:var(--white);background:var(--dark);overflow:hidden}
+.compare .bgimg{position:absolute;inset:-12% 0;opacity:.32}
+.compare .bgimg img{width:100%;height:100%;object-fit:cover}
+.compare .wrap{position:relative;z-index:2}
+.compare .duo{color:rgba(255,255,255,.5)}
+.compare .duo strong{color:var(--white)}
+.compare .kicker{color:#D9C2A8}
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:64px}
+.cmp>div{border-radius:20px;padding:44px;display:grid;gap:26px;align-content:start}
+.cmp .yes{background:var(--white);color:var(--ink-2)}
+.cmp .no{border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);background:rgba(255,255,255,.04)}
+.cmp h3{font-weight:300;font-size:clamp(1.8rem,3vw,2.6rem);letter-spacing:-.02em}
+.cmp .yes h3{color:var(--ink)}
+.cmp .no h3{color:rgba(255,255,255,.7)}
+.cmp ul{list-style:none;margin:0;padding:0;display:grid}
+.cmp li{display:grid;grid-template-columns:28px 1fr;gap:8px;padding:14px 0;border-top:1px solid var(--line)}
+.cmp .no li{border-color:rgba(255,255,255,.14);color:rgba(255,255,255,.72)}
+.cmp .yes li::before{content:"✓";color:var(--accent)}
+.cmp .no li::before{content:"—";opacity:.6}
+@media (max-width:800px){.cmp{grid-template-columns:1fr}.cmp>div{padding:28px}}
+
+/* Como funciona */
+.how{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(40px,7vw,110px);align-items:start}
+.how .sticky{position:sticky;top:140px;display:grid;gap:26px;justify-items:start}
+.how ol{list-style:none;margin:0;padding:0 0 0 40px;position:relative;display:grid;gap:0}
+.how ol::before{content:"";position:absolute;left:11px;top:12px;bottom:12px;width:1px;background:var(--line)}
+.how .fill{position:absolute;left:11px;top:12px;bottom:12px;width:1px;background:var(--ink);transform-origin:top;transform:scaleY(0)}
+.how li{position:relative;padding:0 0 64px;display:grid;gap:10px}
+.how li:last-child{padding-bottom:0}
+.how li::before{content:"";position:absolute;left:-35px;top:8px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:1px solid var(--muted);transition:background .4s,border-color .4s,transform .4s var(--ease)}
+.how li.on::before{background:var(--ink);border-color:var(--ink);transform:scale(1.25)}
+.how li .n{font-size:3.2rem;font-weight:200;color:var(--line);line-height:1;transition:color .5s}
+.how li.on .n{color:var(--accent)}
+.how li h3{font-size:1.5rem;font-weight:400}
+.how li p{max-width:46ch}
+@media (max-width:900px){.how{grid-template-columns:1fr}.how .sticky{position:static}}
+
+/* Galeria arrastável */
+.gal{overflow-x:auto;scrollbar-width:none;cursor:grab;margin-top:56px;user-select:none}
+.gal::-webkit-scrollbar{display:none}
+.gal.drag{cursor:grabbing}
+.gal .row{display:flex;gap:24px;padding-inline:var(--gut);padding-left:max(var(--gut),calc((100vw - var(--wrap))/2 + 16px));width:max-content}
+.gal figure{margin:0;flex:none;border-radius:6px;overflow:hidden;height:clamp(300px,46vw,560px);position:relative}
+.gal figure img{height:100%;width:auto;max-width:none;object-fit:cover;pointer-events:none;transition:transform 1.2s var(--ease)}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figure figcaption{position:absolute;left:20px;bottom:16px;color:#fff;font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.4)}
+.cursor{position:fixed;left:0;top:0;z-index:70;width:96px;height:96px;margin:-48px 0 0 -48px;pointer-events:none}
+.cursor span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--white);color:var(--ink);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;transform:scale(0);transition:transform .45s var(--ease);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.cursor.on span{transform:scale(1)}
+
+/* Lightbox */
+.lb{position:fixed;inset:0;z-index:95;background:rgba(18,14,12,.94);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .5s var(--ease);
+  padding:calc(70px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) calc(70px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.lb.on{opacity:1;pointer-events:auto}
+.lb img{max-height:100%;max-width:100%;border-radius:6px;transform:scale(.94);transition:transform .7s var(--ease)}
+.lb.on img{transform:none}
+.lb button{position:absolute;background:none;border:1px solid rgba(255,255,255,.35);color:#fff;width:52px;height:52px;border-radius:50%;cursor:pointer;font-size:1.2rem;transition:background .3s}
+.lb button:hover{background:rgba(255,255,255,.12)}
+.lb .x{top:calc(16px + env(safe-area-inset-top,0px));right:max(16px,env(safe-area-inset-right,0px))}
+.lb .pv{left:max(16px,env(safe-area-inset-left,0px));top:50%;margin-top:-26px}
+.lb .nx{right:max(16px,env(safe-area-inset-right,0px));top:50%;margin-top:-26px}
+.lb .ct{position:absolute;bottom:calc(24px + env(safe-area-inset-bottom,0px));left:0;right:0;text-align:center;color:rgba(255,255,255,.7);font-size:.8rem;letter-spacing:.3em;text-transform:uppercase}
+
+/* CTA */
+.cta-band{position:relative;overflow:hidden;color:var(--white);background:var(--dark);border-radius:8px;min-height:560px;display:flex;align-items:center}
+.cta-band .bgimg{position:absolute;inset:-10% 0}
+.cta-band .bgimg img{width:100%;height:100%;object-fit:cover}
+.cta-band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,14,12,.78),rgba(18,14,12,.2))}
+.cta-band .in{position:relative;z-index:2;padding:72px clamp(24px,6vw,88px);display:grid;gap:26px;justify-items:start;max-width:720px}
+.cta-band h2{color:var(--white);font-weight:200;font-size:clamp(2rem,4.6vw,3.8rem);letter-spacing:.1em;text-transform:uppercase;line-height:1.08}
+
+/* SOBRE */
+.story{position:relative}
+.story .rail{position:absolute;left:0;top:0;bottom:0;width:1px;background:var(--line)}
+.story .rail i{position:absolute;inset:0;background:var(--accent);transform-origin:top;transform:scaleY(0)}
+.chapter{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:center;padding:clamp(56px,8vw,110px) 0 clamp(56px,8vw,110px) clamp(24px,4vw,56px)}
+.chapter>*{min-width:0}
+.chapter .txt{display:grid;gap:18px}
+.chapter .num{font-size:clamp(3.6rem,7vw,6rem);font-weight:200;color:var(--line);line-height:.9;letter-spacing:-.04em}
+.chapter h2{font-weight:300;font-size:clamp(1.7rem,3vw,2.5rem);letter-spacing:-.02em}
+.chapter .reveal-img{aspect-ratio:4/3}
+.chapter.rev .media{order:-1}
+.chapter.dark{background:var(--dark);color:rgba(255,255,255,.75);border-radius:8px;padding-right:clamp(24px,4vw,56px);margin-block:24px}
+.chapter.dark h2{color:var(--white)}
+.chapter.dark .num{color:rgba(255,255,255,.12)}
+.ph-note{aspect-ratio:4/3;border-radius:6px;border:1px dashed var(--muted);display:grid;place-items:center;text-align:center;padding:24px;color:var(--muted);font-size:.8rem;letter-spacing:.24em;text-transform:uppercase}
+.chapter.dark .ph-note{border-color:rgba(255,255,255,.25);color:rgba(255,255,255,.45)}
+.chapter.solo{grid-template-columns:1fr}
+.chapter.solo .txt{max-width:780px}
+.quote{font-size:clamp(1.8rem,4vw,3.2rem);font-weight:200;color:var(--ink);letter-spacing:.08em;text-transform:uppercase;line-height:1.15;text-wrap:balance}
+@media (max-width:900px){.chapter{grid-template-columns:1fr;gap:28px}.chapter.rev .media{order:0}}
+
+/* AMBIENTES (página) */
+.amb-row{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(40px,6vw,96px);align-items:center;padding-block:clamp(48px,6vw,90px);scroll-margin-top:110px;border-top:1px solid var(--line)}
+.amb-row:first-child{border-top:0}
+.amb-row>*{min-width:0}
+.amb-row:nth-child(even) .media{order:2}
+.amb-row .reveal-img{aspect-ratio:4/3}
+.amb-row .txt{display:grid;gap:20px;justify-items:start}
+.amb-row h2{font-weight:200;font-size:clamp(2.2rem,4.4vw,3.6rem);letter-spacing:.06em;text-transform:uppercase}
+.amb-row ul{margin:0;padding:0;list-style:none;width:100%}
+.amb-row li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:12px 0;color:var(--ink)}
+.amb-row li::after{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);align-self:center}
+.mini{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.mini button{width:78px;aspect-ratio:4/3;border:0;padding:0;border-radius:4px;overflow:hidden;cursor:zoom-in;background:var(--soft);opacity:.75;transition:opacity .3s,transform .5s var(--ease)}
+.mini button:hover{opacity:1;transform:translateY(-3px)}
+.mini img{width:100%;height:100%;object-fit:cover}
+@media (max-width:900px){.amb-row{grid-template-columns:1fr;gap:28px}.amb-row:nth-child(even) .media{order:0}}
+
+/* PEDIDO */
+.track{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,6vw,90px);align-items:start}
+.track>*{min-width:0}
+.track form{display:grid;gap:18px;background:var(--soft);border-radius:20px;padding:clamp(24px,4vw,44px)}
+.track label{font-weight:400;color:var(--ink)}
+.field{width:100%;font:300 1.1rem var(--font);padding:16px 22px;border:1px solid var(--line);border-radius:100px;background:var(--bg);color:var(--ink);transition:border-color .3s}
+.field:focus{outline:none;border-color:var(--ink)}
+.code{letter-spacing:.2em;text-transform:uppercase}
+.hint{font-size:.9rem;color:var(--ink-2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:400 .85rem var(--font);letter-spacing:.1em;padding:7px 16px;border-radius:100px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;transition:border-color .3s,background .3s}
+.chip:hover{border-color:var(--ink)}
+.res-empty{border:1px dashed var(--line);border-radius:20px;padding:40px}
+.res-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:end}
+.res-head h2{font-weight:200;font-size:clamp(2rem,4vw,3rem);letter-spacing:.04em;text-transform:uppercase}
+.tag{font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;padding:6px 14px;border-radius:100px;background:var(--soft);color:var(--accent)}
+.tl{list-style:none;margin:28px 0 0;padding:0;display:grid}
+.tl li{display:grid;grid-template-columns:32px 1fr auto;gap:18px;padding-bottom:24px;position:relative}
+.tl li::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:1px;background:var(--line)}
+.tl li.done::before{background:var(--ink)}
+.tl li:last-child::before{display:none}
+.dot{width:32px;height:32px;border-radius:50%;border:1px solid var(--line);background:var(--bg);display:grid;place-items:center;font-size:.8rem;z-index:1}
+.done .dot{background:var(--ink);border-color:var(--ink);color:#fff}
+.now .dot{border:1.5px solid var(--accent);box-shadow:0 0 0 6px rgba(154,117,80,.14);animation:pulse 2.2s var(--ease) infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 12px rgba(154,117,80,0)}}
+.tl .nm{color:var(--ink);font-weight:400}
+.tl .todo .nm{color:var(--muted)}
+.tl .ds{font-size:.92rem}
+.tl .when{font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.faq{border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;color:var(--ink);font-weight:300;font-size:1.25rem;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:26px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{width:36px;height:36px;flex:none;border-radius:50%;border:1px solid var(--line);position:relative;transition:transform .5s var(--ease),background .3s}
+.faq summary i::before,.faq summary i::after{content:"";position:absolute;left:11px;right:11px;top:17px;height:1px;background:var(--ink)}
+.faq summary i::after{transform:rotate(90deg);transition:transform .5s var(--ease)}
+.faq details[open] summary i{transform:rotate(180deg)}
+.faq details[open] summary i::after{transform:rotate(0)}
+.faq .ans{overflow:hidden}
+.faq .ans p{padding-bottom:26px;max-width:65ch}
+.faq .ans a{color:var(--ink)}
+.err{color:#A3271D;font-size:.9rem;min-height:1.3em}
+@media (max-width:900px){.track{grid-template-columns:1fr}}
+.track .opc{color:var(--ink-2);font-weight:300}
+.track .hint b{color:var(--ink);font-weight:400;white-space:nowrap}
+/* PRIVACIDADE */
+.legal-page{padding-top:calc(88px + clamp(36px,6vw,72px))}
+.legal-page .wrap{max-width:820px}
+.legal-page h1{font-weight:200;font-size:clamp(2rem,4.6vw,3.4rem);letter-spacing:.08em;text-transform:uppercase;margin:20px 0 12px}
+.legal-body{display:grid;gap:14px;margin-top:36px}
+.legal-body h2{font-weight:400;font-size:1.3rem;margin-top:22px}
+.legal-body ul{margin:0;padding-left:20px;display:grid;gap:6px}
+.legal-body a,.consent a{color:var(--ink)}
+
+/* JORNADA */
+.journey{display:grid;grid-template-columns:5fr 7fr;min-height:100vh;min-height:100svh}
+.j-side{position:relative;color:var(--white);background:var(--dark);overflow:hidden}
+.j-side .ims{position:absolute;inset:0}
+.j-side .ims img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.j-side::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,14,12,.82),rgba(18,14,12,.1) 65%);z-index:1}
+.j-side .in{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:clamp(28px,4vw,56px);display:grid;gap:12px}
+.j-side .in small{font-size:.74rem;letter-spacing:.34em;text-transform:uppercase;opacity:.75}
+.j-side h2{color:var(--white);font-weight:200;font-size:clamp(1.8rem,3vw,2.8rem);letter-spacing:.02em}
+.j-main{padding:calc(130px + env(safe-area-inset-top,0px)) clamp(20px,5vw,80px) 56px;display:flex;flex-direction:column;gap:32px;min-width:0;background:var(--bg)}
+.prog{display:grid;gap:12px}
+.prog span{font-size:.76rem;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-variant-numeric:tabular-nums}
+.prog .bar{height:1px;background:var(--line)}
+.prog .bar i{display:block;height:100%;background:var(--ink);transform-origin:left;transition:transform .8s var(--ease)}
+.q{display:grid;gap:20px;align-content:start;flex:1}
+.q h3{font-weight:300;font-size:clamp(1.8rem,3.2vw,2.8rem);color:var(--ink);letter-spacing:-.02em;text-wrap:balance}
+.opts{display:grid;gap:12px}
+.opts.cards{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.opts.thumbs{grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.opt{display:flex;gap:16px;align-items:center;text-align:left;padding:20px 22px;border:1px solid var(--line);border-radius:16px;background:var(--bg);color:var(--ink);font:inherit;font-weight:400;cursor:pointer;
+  transition:border-color .3s,box-shadow .3s,transform .5s var(--ease)}
+.opt:hover{border-color:var(--ink);transform:translateY(-2px)}
+.opt[aria-pressed="true"]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.opt .ck{flex:none;width:24px;height:24px;border:1px solid var(--muted);border-radius:50%;display:grid;place-items:center;font-size:.72rem;transition:background .3s,border-color .3s}
+.opt[aria-pressed="true"] .ck{background:var(--ink);border-color:var(--ink);color:#fff}
+.opt small{display:block;color:var(--ink-2);font-weight:300;font-size:.9rem;margin-top:2px}
+.opt.th{flex-direction:column;align-items:stretch;padding:0;overflow:hidden;gap:0}
+.opt.th .im{aspect-ratio:4/3;overflow:hidden}
+.opt.th img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.opt.th:hover img{transform:scale(1.06)}
+.opt.th .lb2{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;gap:8px}
+.opt.th.noimg .lb2{min-height:100%;padding:22px 16px}
+.consent{display:flex;gap:12px;align-items:flex-start;font-size:.94rem}
+.consent input{margin-top:5px;width:18px;height:18px;accent-color:var(--ink)}
+.dz{border:1px dashed var(--muted);border-radius:20px;padding:40px;text-align:center;display:grid;gap:6px;cursor:pointer;background:var(--soft);transition:border-color .3s,background .3s}
+.dz:hover,.dz.over{border-color:var(--ink);background:var(--bg)}
+.dz b{color:var(--ink);font-weight:400}
+.field.area{border-radius:20px;min-height:168px;resize:vertical;line-height:1.55;font-size:1.04rem;padding:18px 22px;display:block}
+.count{font-size:.8rem;color:var(--muted);text-align:right;font-variant-numeric:tabular-nums;margin-top:-10px}
+.files{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:.94rem}
+.files li{display:flex;justify-content:space-between;align-items:center;gap:12px;min-width:0}
+.files li span{min-width:0;overflow-wrap:anywhere}
+.files .rm{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--bg);color:var(--ink-2);cursor:pointer;font-size:1rem;line-height:1;transition:border-color .3s,color .3s}
+.files .rm:hover{border-color:var(--ink);color:var(--ink)}
+.filebox{border:1px solid var(--accent);border-radius:20px;padding:22px 24px;display:grid;gap:10px}
+.filebox b{color:var(--ink);font-weight:400;font-size:1.06rem}
+.filebox p{font-size:.96rem}
+.btn.final{width:100%;white-space:normal;justify-content:space-between;text-align:left;font-size:.92rem;line-height:1.4;padding:14px 14px 14px 32px;gap:20px;border-radius:44px}
+.btn.final .ar{flex:none;width:46px;height:46px}
+.btn.final .ar svg{width:18px;height:18px}
+.wa-note{font-size:.92rem;color:var(--ink-2)}
+.wa-note b{color:var(--ink);font-weight:400;white-space:nowrap}
+.summary{display:grid;grid-template-columns:auto 1fr;gap:12px 28px;background:var(--soft);border-radius:20px;padding:28px;margin:0}
+.summary dt{color:var(--ink-2)}
+.summary dd{margin:0;color:var(--ink);font-weight:400;min-width:0;overflow-wrap:anywhere}
+.notice{font-size:.92rem;border-left:1px solid var(--accent);padding:4px 0 4px 16px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.j-nav{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.back{background:none;border:0;color:var(--ink-2);font:400 .82rem var(--font);letter-spacing:.2em;text-transform:uppercase;cursor:pointer;padding:10px 0}
+.back:hover{color:var(--ink)}
+@media (max-width:900px){.journey{grid-template-columns:1fr}.j-side{height:300px}.j-main{padding:40px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px))}}
+@media (max-width:560px){.summary{grid-template-columns:1fr;gap:2px;padding:22px}.summary dt{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;margin-top:12px}.summary dt:first-child{margin-top:0}.row .btn{width:100%;justify-content:space-between}}
+
+/* RODAPÉ */
+footer{background:var(--dark);color:rgba(255,255,255,.7);padding-block:clamp(72px,9vw,120px) 32px;overflow:hidden}
+footer .grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer .call{display:grid;gap:24px;justify-items:start;align-content:start}
+footer .call h3{color:#fff;font-weight:200;font-size:clamp(1.6rem,2.6vw,2.2rem);max-width:16ch}
+footer h4{color:#fff;font-weight:400;font-size:.76rem;letter-spacing:.32em;text-transform:uppercase;margin-bottom:18px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+footer a{text-decoration:none;transition:color .3s}
+footer a:hover{color:#fff}
+footer .tbd{opacity:.45;font-style:italic}
+footer .big{font-weight:200;font-size:clamp(3.4rem,15.5vw,15rem);letter-spacing:.2em;line-height:.9;color:rgba(255,255,255,.07);margin:80px 0 0;white-space:nowrap;text-align:center}
+footer .legal{margin-top:28px;padding-top:24px;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.85rem;opacity:.7}
+@media (max-width:900px){footer .grid{grid-template-columns:1fr 1fr}footer .call{grid-column:1/-1}}
+@media (max-width:480px){footer .grid{grid-template-columns:1fr}}
+
+.view[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.hero .slide{clip-path:none!important;opacity:0}.hero .slide.on{opacity:1}}
+</style>
+</head>
+<body>
+<div class="curtain boot" id="curtain" aria-hidden="true">
+  <div class="lg"><span class="logo-img" id="cLogo"></span></div>
+  <div class="bar"><i id="cBar"></i></div>
+</div>
+<div class="cursor" id="cursor" aria-hidden="true"><span>Arraste</span></div>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Mônaco Ambientes, início"><span class="logo-img"></span></a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><i></i><i></i></button>
+    <nav class="main" id="mainNav" aria-label="Principal">
+      <a class="lnk" href="#sobre" data-route="sobre">A Mônaco</a>
+      <a class="lnk amb" href="#ambientes" data-route="ambientes" id="ambLink" aria-haspopup="true">Ambientes <svg viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M1 3l4 4 4-4"/></svg></a>
+      <div class="msub" id="mSub"></div>
+      <a class="lnk" href="#pedido" data-route="pedido">Acompanhe seu pedido</a>
+      <a class="btn" href="#orcamento">Faça seu projeto <span class="ar"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11L11 3M5 3h6v6"/></svg></span></a>
+    </nav>
+  </div>
+</header>
+<div class="mega" id="mega" aria-label="Ambientes">
+  <div class="wrap">
+    <ul id="megaList"></ul>
+    <div class="pv" id="megaPv"><p id="megaTxt"></p></div>
+  </div>
+</div>
+
+<main>
+<!-- ================= INÍCIO ================= -->
+<div class="view" id="v-inicio">
+  <div class="hero bleed" id="hero">
+    <div class="slide on" data-i="0"><div class="img"><img src="img/f39.webp" srcset="img/f39-s.webp 720w, img/f39.webp 1800w" sizes="100vw" alt="Sala com estante iluminada e painel de TV" fetchpriority="high" decoding="async"></div></div>
+    <div class="slide" data-i="1"><div class="img"><img data-src="img/f01.webp" data-srcset="img/f01-s.webp 720w, img/f01.webp 1800w" sizes="100vw" alt="Cozinha planejada com armários azul-petróleo e bancada iluminada" decoding="async"></div></div>
+    <div class="slide" data-i="2"><div class="img"><img data-src="img/f26.webp" data-srcset="img/f26-s.webp 720w, img/f26.webp 1800w" sizes="100vw" alt="Dormitório com armários pretos e iluminação indireta" decoding="async"></div></div>
+    <div class="cap"><div class="wrap">
+      <div class="txt" data-i="0">
+        <span class="kicker">Mônaco Ambientes Planejados</span>
+        <h1 class="sp">Marcenaria planejada em Juiz de Fora</h1>
+        <p>Projeto, fabricação própria e montagem de ambientes sob medida para residências e espaços comerciais.</p>
+        <a class="more" href="#orcamento">Fazer meu projeto <i></i></a>
+      </div>
+      <div class="txt" data-i="1" hidden>
+        <span class="kicker">Ambientes</span>
+        <h1 class="sp">Cozinhas, salas e dormitórios sob medida</h1>
+        <p>Do desenho ao acabamento, cada peça é projetada para as medidas do espaço e a rotina de quem vai usar.</p>
+        <a class="more" href="#ambientes">Ver ambientes <i></i></a>
+      </div>
+      <div class="txt" data-i="2" hidden>
+        <span class="kicker">Faça seu projeto</span>
+        <h1 class="sp">Do projeto à montagem</h1>
+        <p>Conte o que você precisa em poucos passos e continue o atendimento pelo WhatsApp com a equipe da Mônaco.</p>
+        <a class="more" href="#orcamento">Pedir orçamento <i></i></a>
+      </div>
+    </div></div>
+    <div class="hero-ui"><div class="wrap">
+      <div class="hero-dots" id="heroDots">
+        <button data-i="0" class="on"><span>01 Sala</span><i></i></button>
+        <button data-i="1"><span>02 Cozinha</span><i></i></button>
+        <button data-i="2"><span>03 Dormitório</span><i></i></button>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"><i></i></div>
+    </div></div>
+  </div>
+
+  <section>
+    <div class="wrap intro">
+      <div class="txt">
+        <span class="kicker" data-rv>Móveis planejados sob medida</span>
+        <h2 class="duo sp">Móveis planejados <strong>Mônaco:</strong> projetos sob medida para a sua casa</h2>
+        <p class="lead" data-rv>Desenvolvemos projetos completos para transformar seus ambientes, com mais organização, funcionalidade e aproveitamento de espaço. Cada projeto considera o seu espaço, a sua rotina e o que você precisa no dia a dia.</p>
+        <div data-rv><a class="btn mag" href="#orcamento">Fazer meu projeto <span class="ar"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11L11 3M5 3h6v6"/></svg></span></a></div>
+      </div>
+      <div class="side">
+        <div class="reveal-img" data-ri data-px><img src="img/f05.webp" srcset="img/f05-s.webp 720w, img/f05.webp 1800w" sizes="(min-width:900px) 50vw, 100vw" alt="Painel ripado em madeira com aparador e iluminação" loading="lazy" decoding="async"></div>
+        <p data-rv>Do ambiente único à residência completa, a fabricação acontece no nosso próprio galpão em Juiz de Fora.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="mq-row" id="mq"></div></div>
+
+  <section>
+    <div class="wrap">
+      <span class="kicker" data-rv>Diferenciais</span>
+      <h2 class="duo sp" style="margin-top:22px">O que você encontra na <strong>Mônaco</strong></h2>
+      <div class="feat" data-stg>
+        <div><svg viewBox="0 0 44 44"><rect x="4" y="16" width="36" height="12" rx="1"/><path d="M10 16v5M16 16v3M22 16v5M28 16v3M34 16v5"/></svg><h3>Projeto personalizado</h3><p>Cada móvel desenhado para as medidas reais do seu espaço.</p></div>
+        <div><svg viewBox="0 0 44 44"><path d="M4 38V18l11 6v-6l11 6v-6l14 8v12z"/><path d="M4 38h36"/></svg><h3>Fabricação própria</h3><p>Produção no nosso galpão, com controle em cada etapa.</p></div>
+        <div><svg viewBox="0 0 44 44"><circle cx="15" cy="14" r="6"/><circle cx="30" cy="16" r="4.5"/><path d="M5 37c0-7 4.5-11 10-11s10 4 10 11M23 37c0-6 3-10 7-10s8 4 8 10"/></svg><h3>Décadas de marcenaria</h3><p>Experiência construída ao longo de décadas, hoje aliada a tecnologia e processos modernos.</p></div>
+        <div><svg viewBox="0 0 44 44"><path d="M6 38h32M11 38V10h22v28M16 17h4M24 17h4M16 24h4M24 24h4M20 38v-7h4v7"/></svg><h3>Para quem mora e quem constrói</h3><p>Clientes, arquitetos, imobiliárias, construtoras e incorporadoras.</p></div>
+        <div><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="16"/><path d="M6 22h32M22 6c5 4.5 7 10 7 16s-2 11.5-7 16c-5-4.5-7-10-7-16s2-11.5 7-16z"/></svg><h3>Design atualizado</h3><p>Referências como a ForMóbile e o Salone del Mobile de Milão.</p></div>
+        <div><svg viewBox="0 0 44 44"><path d="M22 39s-12-11-12-21a12 12 0 0 1 24 0c0 10-12 21-12 21z"/><circle cx="22" cy="18" r="4.5"/></svg><h3>Atendimento no Sudeste</h3><p>Raízes em Juiz de Fora e projetos em toda a região.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="hs bleed" id="hsSec">
+    <div class="wrap pad hs-head">
+      <div style="display:grid;gap:22px"><span class="kicker" data-rv>Ambientes</span><h2 class="duo sp">Soluções planejadas para <strong>cada ambiente</strong></h2></div>
+      <div class="hs-count" data-rv><span id="hsNum">01</span><i><b id="hsBar"></b></i><span id="hsTot">08</span></div>
+    </div>
+    <div class="hs-track" id="hsTrack"></div>
+  </div>
+
+  <section>
+    <div class="wrap split">
+      <div class="reveal-img" data-ri data-px><img src="img/f29.webp" srcset="img/f29-s.webp 720w, img/f29.webp 1800w" sizes="(min-width:900px) 50vw, 100vw" alt="Dormitório com armários verdes e nicho de madeira iluminado" loading="lazy" decoding="async"></div>
+      <div class="txt">
+        <span class="kicker" data-rv>Por que planejar</span>
+        <h2 class="duo sp">Por que escolher móveis <strong>planejados Mônaco</strong></h2>
+        <p data-rv>Planejar é investir em um espaço que funciona melhor no dia a dia. Diferente do móvel pronto, o projeto se adapta ao seu ambiente e à forma como ele vai ser usado.</p>
+        <p data-rv>Cada solução aproveita bem cada canto, com ergonomia e acabamento que acompanham o restante da casa. E como fabricamos o que projetamos, cada detalhe sai da prancheta direto para a nossa bancada.</p>
+        <div data-rv><a class="btn ghost" href="#sobre">Conheça a Mônaco <span class="ar"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11L11 3M5 3h6v6"/></svg></span></a></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="compare bleed">
+    <div class="bgimg" data-bgpx><img src="img/f17.webp" srcset="img/f17-s.webp 720w, img/f17.webp 1800w" sizes="100vw" alt="" loading="lazy" decoding="async"></div>
+    <div class="wrap pad">
+      <span class="kicker" data-rv>Cozinha planejada</span>
+      <h2 class="duo sp" style="margin-top:22px">Planejado <strong>ou móvel pronto?</strong></h2>
+      <div class="cmp">
+        <div class="yes" data-from="left">
+          <h3>Planejado Mônaco</h3>
+          <ul>
+            <li>Projeto feito na medida exata do seu espaço</li>
+            <li>Alturas pensadas para quem usa a cozinha</li>
+            <li>Organização interna que facilita a rotina</li>
+            <li>Materiais escolhidos para cada tipo de uso</li>
+            <li>Acabamento combinando com o resto da casa</li>
+          </ul>
+        </div>
+        <div class="no" data-from="right">
+          <h3>Móvel pronto</h3>
+          <ul>
+            <li>Medidas padrão que nem sempre se encaixam</li>
+            <li>Sobras e vãos difíceis de aproveitar</li>
+            <li>Você se adapta ao móvel, e não o contrário</li>
+            <li>Poucas opções de material e cor</li>
+            <li>Combinação depende das peças disponíveis</li>
+          </ul>
+        </div>
+      </div>
+      <div style="margin-top:48px" data-rv><a class="btn light mag" href="#orcamento" data-pre="cozinha">Quero orçar minha cozinha <span class="ar"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11L11 3M5 3h6v6"/></svg></span></a></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap how">
+      <div class="sticky">
+        <span class="kicker" data-rv>Como funciona</span>
+        <h2 class="duo sp">Do primeiro contato <strong>à montagem</strong></h2>
+        <p data-rv>Um processo simples, acompanhado em todas as etapas, com produção na nossa própria fábrica.</p>
+        <div data-rv><a class="btn mag" href="#orcamento">Começar agora <span class="ar"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11L11 3M5 3h6v6"/></svg></span></a></div>
+      </div>
+      <ol id="howList">
+        <span class="fill" id="howFill"></span>
+        <li><span class="n">01</span><h3>Atendimento</h3><p>Entendemos seu espaço, sua rotina e o que você espera do ambiente.</p></li>
+        <li><span class="n">02</span><h3>Projeto</h3><p>Desenhamos a solução e ajustamos com você até ficar do seu jeito.</p></li>
+        <li><span class="n">03</span><h3>Medição técnica</h3><p>Conferimos as medidas reais no local antes de produzir.</p></li>
+        <li><span class="n">04</span><h3>Produção</h3><p>Os móveis são fabricados no nosso galpão em Juiz de Fora.</p></li>
+        <li><span class="n">05</span><h3>Instalação</h3><p>Montagem conforme o projeto aprovado, pronta para o uso.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="bleed" style="padding-top:0">
+    <div class="wrap pad" style="display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap">
+      <div style="display:grid;gap:22px"><span class="kicker" data-rv>Inspire-se</span><h2 class="duo sp">Inspire-se com <strong>ambientes planejados</strong></h2></div>
+      <p class="hint" data-rv>Arraste para o lado · clique para ampliar</p>
+    </div>
+    <div class="gal" id="gal"><div class="row" id="galRow"></div></div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="cta-band">
+        <div class="bgimg" data-bgpx><img src="img/f25.webp" srcset="img/f25-s.webp 720w, img/f25.webp 1800w" sizes="100vw" alt="" loading="lazy" decoding="async"></div>
+        <div class="in">
+          <h2 class="sp">Comece seu projeto com a Mônaco</h2>
+          <p style="font-size:1.12rem;opacity:.9" data-rv>Fale com um especialista e descubra a melhor solução para o seu ambiente.</p>
+          <div data-rv><a class="btn light mag" href="#orcamento">Fazer meu projeto <span class="ar"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11L11 3M5 3h6v6"/></svg></span></a></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= SOBRE ================= -->
+<div class="view" id="v-sobre" hidden>
+  <div class="banner bleed"><div class="img" data-bnpx><img src="img/f28.webp" srcset="img/f28-s.webp 720w, img/f28.webp 1800w" sizes="100vw" alt="" decoding="async" loading="lazy"></div><div class="wrap"><span class="kicker" style="color:#E8D6C2">A Mônaco</span><h1 class="sp">Nossa história</h1><p data-rv>Uma trajetória familiar de tradição, inovação e evolução.</p></div></div>
+  <div class="wrap crumb"><a href="#inicio">Início</a><span aria-hidden="true">→</span><span>A Mônaco</span></div>
+  <section style="padding-top:32px">
+    <div class="wrap">
+      <h2 class="duo sp" style="max-width:26ch;font-size:clamp(1.6rem,3vw,2.5rem)">A história da Mônaco Móveis é construída sobre <strong>uma tradição familiar que atravessa gerações.</strong></h2>
+      <p class="lead" data-rv style="margin-top:28px">Uma trajetória que começou com o aprendizado de um ofício, evoluiu para diferentes segmentos da indústria e se consolidou no mercado de móveis planejados e ambientes personalizados.</p>
+      <div class="story" id="story" style="margin-top:56px">
+        <div class="rail"><i id="storyRail"></i></div>
+        <article class="chapter">
+          <div class="txt">
+            <span class="num">01</span><span class="kicker">As origens</span>
+            <h2 class="sp">O nascimento de uma tradição</h2>
+            <p data-rv>Tudo começou com a história de seu fundador, que ainda na adolescência, no estado do Rio de Janeiro, teve a oportunidade de aprender a profissão com um mestre marceneiro de origem portuguesa. Foi nesse período que desenvolveu os primeiros conhecimentos sobre a arte da marcenaria, adquirindo uma experiência que mais tarde se transformaria no alicerce de um negócio familiar.</p>
+            <p data-rv>Anos depois, trouxe esse conhecimento para Juiz de Fora, Minas Gerais, onde iniciou uma pequena marcenaria. Os primeiros trabalhos envolviam consertos de móveis, fabricação de caixas para artesanato e pequenas peças de madeira. Com poucos recursos, mas muita dedicação, começou a construir uma história que atravessaria gerações.</p>
+          </div>
+          <div class="media"><div class="reveal-img" data-ri data-px><img src="img/f12.webp" srcset="img/f12-s.webp 720w, img/f12.webp 1800w" sizes="(min-width:900px) 50vw, 100vw" alt="Armários sob medida acompanhando a inclinação do teto" loading="lazy" decoding="async"></div></div>
+        </article>
+        <article class="chapter rev">
+          <div class="txt">
+            <span class="num">02</span><span class="kicker">Expansão</span>
+            <h2 class="sp">O crescimento de um negócio familiar</h2>
+            <p data-rv>Com o passar dos anos, a pequena oficina foi se transformando. A empresa ampliou suas atividades, passou a fabricar móveis soltos e diversificou sua produção, acompanhando as oportunidades e as transformações do mercado.</p>
+            <p data-rv>Ao longo dessa trajetória, foram diferentes endereços, oficinas e estruturas produtivas, cada uma representando uma nova etapa de crescimento.</p>
+            <p data-rv>A marcenaria passou a contar com a participação dos filhos, que desde pequenos acompanharam de perto a rotina de produção e aprenderam o ofício diretamente com o pai e a mãe, mantendo viva a tradição familiar.</p>
+          </div>
+          <div class="media"><div class="reveal-img" data-ri data-px><img src="img/f10.webp" srcset="img/f10-s.webp 720w, img/f10.webp 1800w" sizes="(min-width:900px) 50vw, 100vw" alt="Armário embutido com nicho ao lado da sala" loading="lazy" decoding="async"></div></div>
+        </article>
+        <article class="chapter dark solo">
+          <div class="txt">
+            <span class="num">03</span><span class="kicker" style="color:#D9C2A8">Inovação e mercado internacional</span>
+            <h2 class="sp">A era do skate</h2>
+            <p data-rv>Em uma das fases mais marcantes de sua história, a empresa expandiu sua atuação para o segmento de skateboards, desenvolvendo e fabricando shapes e produtos voltados ao universo do skate.</p>
+            <p data-rv>Essa nova etapa representou um importante movimento de diversificação industrial. A produção ganhou identidade própria e alcançou mercados internacionais, com comercialização de produtos para outros países.</p>
+            <p data-rv>A marca também conquistou espaço no cenário do skate, participando e patrocinando grandes eventos do segmento, fortalecendo sua presença em um mercado que exige qualidade, desempenho e conexão com a cultura esportiva.</p>
+            <p data-rv>Essa experiência ampliou os horizontes da empresa e reforçou uma característica que permanece até hoje: a capacidade de inovar, desenvolver produtos e identificar novas oportunidades de mercado.</p>
+          </div>
+          <!-- foto deste capítulo: incluir aqui quando o arquivo chegar -->
+        </article>
+        <article class="chapter rev solo">
+          <div class="txt">
+            <span class="num">04</span><span class="kicker">Nova geração</span>
+            <h2 class="sp">Profissionalização e estrutura</h2>
+            <p data-rv>Com a continuidade da família à frente do negócio, iniciou-se uma nova fase de profissionalização e expansão.</p>
+            <p data-rv>A operação evoluiu para uma estrutura de galpão, ampliando sua capacidade produtiva, organização e processos de fabricação. O conhecimento artesanal adquirido ao longo dos anos passou a caminhar junto com novas tecnologias, equipamentos e métodos de produção.</p>
+            <p data-rv>A união entre experiência prática, visão empreendedora e continuidade familiar tornou-se um dos principais pilares da empresa.</p>
+          </div>
+          <!-- foto deste capítulo: incluir aqui quando o arquivo chegar -->
+        </article>
+        <article class="chapter">
+          <div class="txt">
+            <span class="num">05</span><span class="kicker">Especialização</span>
+            <h2 class="sp">O universo dos ambientes planejados</h2>
+            <p data-rv>Acompanhando a evolução da arquitetura, do design de interiores e das necessidades do mercado imobiliário, a empresa direcionou sua atuação para a especialização em móveis planejados.</p>
+            <p data-rv>Essa transformação marcou uma nova etapa: o desenvolvimento de soluções completas para ambientes residenciais e comerciais, com foco em funcionalidade, aproveitamento inteligente dos espaços, estética contemporânea e excelência nos acabamentos.</p>
+            <p data-rv>Hoje, a Mônaco trabalha com projetos personalizados, desde ambientes individuais até residências completas, apartamentos e empreendimentos imobiliários.</p>
+          </div>
+          <div class="media"><div class="reveal-img" data-ri data-px><img src="img/f16.webp" srcset="img/f16-s.webp 720w, img/f16.webp 1800w" sizes="(min-width:900px) 50vw, 100vw" alt="Apartamento com móveis planejados integrados" loading="lazy" decoding="async"></div></div>
+        </article>
+        <article class="chapter rev">
+          <div class="txt">
+            <span class="num">06</span><span class="kicker">Design e inovação</span>
+            <h2 class="sp">Conectados ao mercado global</h2>
+            <p data-rv>A busca por evolução faz parte da cultura da empresa. A Mônaco acompanha tendências nacionais e internacionais de arquitetura, design e indústria moveleira, utilizando como referências importantes eventos do setor, como a ForMóbile, em São Paulo, e o Salone del Mobile, em Milão, na Itália.</p>
+            <p data-rv>A observação de novas tecnologias, materiais, revestimentos, ferragens e soluções construtivas contribui para a constante atualização dos projetos e processos produtivos.</p>
+          </div>
+          <div class="media"><div class="reveal-img" data-ri data-px><img src="img/f49.webp" srcset="img/f49-s.webp 720w, img/f49.webp 1800w" sizes="(min-width:900px) 50vw, 100vw" alt="Ambiente revestido em madeira com armário embutido e ripado curvo" loading="lazy" decoding="async"></div></div>
+        </article>
+        <article class="chapter">
+          <div class="txt">
+            <span class="num">07</span><span class="kicker">Presença regional</span>
+            <h2 class="sp">Raízes em Juiz de Fora, atuação no Sudeste</h2>
+            <p data-rv>Mantendo suas raízes em Juiz de Fora, Minas Gerais, a Mônaco ampliou sua presença e passou a atender projetos em diferentes localidades da região Sudeste.</p>
+            <p data-rv>Sua atuação contempla clientes particulares, arquitetos, imobiliárias, construtoras e incorporadoras, oferecendo soluções que vão desde móveis sob medida até projetos completos de apartamentos e empreendimentos.</p>
+            <p data-rv>A empresa mantém sua essência familiar, com a participação das novas gerações na continuidade de um negócio construído ao longo de décadas.</p>
+          </div>
+          <div class="media"><div class="reveal-img" data-ri data-px><img src="img/f36.webp" srcset="img/f36-s.webp 720w, img/f36.webp 1800w" sizes="(min-width:900px) 50vw, 100vw" alt="Sala com painel de madeira e rack suspenso" loading="lazy" decoding="async"></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+  <section class="soft bleed">
+    <div class="wrap pad" style="display:grid;gap:28px;justify-items:start;max-width:900px">
+      <span class="kicker" data-rv>Mônaco Móveis · Uma história que continua sendo construída</span>
+      <p class="lead" data-rv>Mais do que fabricar móveis, acreditamos na capacidade de transformar espaços, valorizar imóveis e criar ambientes que acompanham a vida das pessoas.</p>
+      <p class="lead" data-rv>Nossa história começou em uma pequena oficina, cresceu com o trabalho de uma família e continua evoluindo com tecnologia, conhecimento e compromisso com cada projeto.</p>
+      <p class="quote sp">Tradição em cada detalhe. Excelência em cada ambiente.</p>
+      <div data-rv><a class="btn mag" href="#orcamento">Fazer meu projeto <span class="ar"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11L11 3M5 3h6v6"/></svg></span></a></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= AMBIENTES ================= -->
+<div class="view" id="v-ambientes" hidden>
+  <div class="banner bleed"><div class="img" data-bnpx><img src="img/f20.webp" srcset="img/f20-s.webp 720w, img/f20.webp 1800w" sizes="100vw" alt="" decoding="async" loading="lazy"></div><div class="wrap"><span class="kicker" style="color:#E8D6C2">Móveis planejados</span><h1 class="sp">Ambientes</h1><p data-rv>Projetos sob medida para cada espaço da casa e do seu negócio.</p></div></div>
+  <div class="wrap crumb"><a href="#inicio">Início</a><span aria-hidden="true">→</span><span>Ambientes</span></div>
+  <section style="padding-top:8px"><div class="wrap" id="ambList"></div></section>
+</div>
+
+<!-- ================= PEDIDO ================= -->
+<div class="view" id="v-pedido" hidden>
+  <div class="banner bleed"><div class="img" data-bnpx><img src="img/f37.webp" srcset="img/f37-s.webp 720w, img/f37.webp 1800w" sizes="100vw" alt="" decoding="async" loading="lazy"></div><div class="wrap"><span class="kicker" style="color:#E8D6C2">Área do cliente</span><h1 class="sp">Acompanhe seu pedido</h1><p data-rv>Consulte o andamento do seu pedido direto com a equipe da Mônaco.</p></div></div>
+  <div class="wrap crumb"><a href="#inicio">Início</a><span aria-hidden="true">→</span><span>Acompanhe seu pedido</span></div>
+  <section style="padding-top:32px">
+    <div class="wrap track">
+      <form id="trackForm" novalidate data-rv>
+        <h2 class="duo" style="font-size:2rem">Consulte pelo <strong>WhatsApp</strong></h2>
+        <p class="hint">Informe seus dados e fale direto com a equipe da Mônaco, que confere em que etapa o seu pedido está.</p>
+        <label for="trkNome">Nome completo</label>
+        <input class="field" id="trkNome" type="text" autocomplete="name" placeholder="Nome de quem assinou o contrato">
+        <label for="trkCod">Número do contrato ou pedido <span class="opc">(se tiver)</span></label>
+        <input class="field" id="trkCod" type="text" autocomplete="off" placeholder="Opcional">
+        <div class="err" id="trackErr" role="alert"></div>
+        <div><a class="btn" id="trkBtn" target="_blank" rel="noopener" href="#pedido">Consultar pelo WhatsApp <span class="ar"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11L11 3M5 3h6v6"/></svg></span></a></div>
+        <p class="hint">Se preferir, chame a Mônaco no <b id="trkNum"></b>.</p>
+      </form>
+      <div data-rv>
+        <span class="kicker">Etapas do pedido</span>
+        <ol class="tl">
+          <li><span class="dot">1</span><div><div class="nm">Projeto</div><div class="ds">Desenho da solução e ajustes até a sua aprovação.</div></div></li>
+          <li><span class="dot">2</span><div><div class="nm">Medição técnica</div><div class="ds">Conferência das medidas reais no local antes de produzir.</div></div></li>
+          <li><span class="dot">3</span><div><div class="nm">Produção</div><div class="ds">Fabricação dos móveis no nosso galpão em Juiz de Fora.</div></div></li>
+          <li><span class="dot">4</span><div><div class="nm">Instalação</div><div class="ds">Montagem conforme o projeto aprovado.</div></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section style="padding-top:0">
+    <div class="wrap" style="max-width:900px">
+      <h2 class="duo sp" style="margin-bottom:28px">Perguntas <strong>frequentes</strong></h2>
+      <div class="faq" id="faq" data-rv>
+        <details><summary>Como acompanho o meu pedido? <i></i></summary><div class="ans"><p>Fale com a Mônaco pelo <span id="faqWa">WhatsApp</span>. Informe seu nome completo e, se tiver, o número do contrato, e a equipe confere em que etapa o pedido está.</p></div></details>
+        <details><summary>O que preciso informar? <i></i></summary><div class="ans"><p>O nome de quem assinou o contrato. O número do contrato ou do pedido ajuda a localizar mais rápido, mas não é obrigatório.</p></div></details>
+        <details><summary>Tenho mais de um contrato. Como faço? <i></i></summary><div class="ans"><p>Informe os contratos na mesma conversa e peça o andamento de cada um.</p></div></details>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= PRIVACIDADE ================= -->
+<div class="view" id="v-privacidade" hidden>
+  <section class="legal-page">
+    <div class="wrap">
+      <div class="crumb" style="padding-top:0"><a href="#inicio">Início</a><span aria-hidden="true">→</span><span>Política de privacidade</span></div>
+      <span class="kicker">Institucional</span>
+      <h1 class="sp">Política de privacidade</h1>
+      <p class="hint">Última atualização: 17 de dezembro de 2026.</p>
+      <div class="legal-body">
+        <h2>Quem somos</h2>
+        <p>Esta política explica como a Mônaco Ambientes (CNPJ 44.732.834/0001-67), de Juiz de Fora, MG, trata os dados pessoais de quem usa este site. Para qualquer assunto sobre os seus dados, fale com a gente pelo WhatsApp <a href="https://wa.me/5532991996819" target="_blank" rel="noopener">(32) 99199-6819</a>.</p>
+        <h2>Quais dados você informa</h2>
+        <p>No formulário "Faça seu projeto", você informa:</p>
+        <ul>
+          <li>nome completo, telefone/WhatsApp e e-mail;</li>
+          <li>seu perfil (cliente final, arquiteto ou designer, construtora ou imobiliária);</li>
+          <li>ambiente, tipo e descrição do projeto, cidade do imóvel, prazo desejado e faixa de investimento.</li>
+        </ul>
+        <p>Na página "Acompanhe seu pedido", você informa seu nome e, se quiser, o número do contrato.</p>
+        <h2>Como os dados chegam até a Mônaco</h2>
+        <p>O site organiza as suas respostas em uma mensagem e abre uma conversa no WhatsApp da Mônaco. Os dados só são enviados quando você toca em enviar no WhatsApp. O site não guarda as suas respostas em um cadastro próprio.</p>
+        <p>Fotos, plantas e outros arquivos não são enviados pelo site: você os anexa diretamente na conversa.</p>
+        <h2>Para que usamos</h2>
+        <p>Para entrar em contato, entender o seu projeto, preparar o orçamento e prestar o atendimento. O tratamento se apoia no seu consentimento, dado no formulário, e nas etapas preliminares à contratação, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>
+        <h2>Com quem compartilhamos</h2>
+        <p>Não vendemos nem cedemos os seus dados para publicidade de terceiros. O atendimento acontece pelo WhatsApp, serviço da Meta, que trata as mensagens conforme a política de privacidade dele.</p>
+        <h2>Cookies e serviços externos</h2>
+        <p>Este site não usa cookies de publicidade nem ferramentas de rastreamento. Para funcionar, ele carrega fontes e componentes de serviços externos, como o Google Fonts, que podem registrar dados técnicos, como o endereço IP.</p>
+        <h2>Por quanto tempo guardamos</h2>
+        <p>Os dados ficam na conversa do WhatsApp e nos registros de atendimento da Mônaco pelo tempo necessário para o orçamento, a execução do projeto e o cumprimento de obrigações legais.</p>
+        <h2>Seus direitos</h2>
+        <p>Você pode pedir a confirmação do tratamento, o acesso, a correção ou a exclusão dos seus dados, e retirar o seu consentimento a qualquer momento. Basta pedir pelo WhatsApp <a href="https://wa.me/5532991996819" target="_blank" rel="noopener">(32) 99199-6819</a>.</p>
+        <h2>Alterações</h2>
+        <p>Esta política pode ser atualizada. A data no início da página indica a versão em vigor.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= ORÇAMENTO ================= -->
+<div class="view" id="v-orcamento" hidden>
+  <div class="journey bleed">
+    <div class="j-side">
+      <div class="ims" id="jIms"><img src="img/f39.webp" srcset="img/f39-s.webp 720w, img/f39.webp 1800w" sizes="(min-width:900px) 42vw, 100vw" alt="" decoding="async" loading="lazy"></div>
+      <div class="in"><small>Seu projeto com a Mônaco</small><h2 id="jSide">Olá, vamos tornar o seu projeto uma realidade.</h2></div>
+    </div>
+    <div class="j-main">
+      <div class="prog"><span id="progLabel">Etapa 01 de 11</span><div class="bar"><i id="progBar" style="transform:scaleX(0)"></i></div></div>
+      <div class="q" id="qBox" aria-live="polite"></div>
+      <div class="err" id="qErr" role="alert"></div>
+      <div class="j-nav">
+        <button class="back" id="btnBack" type="button">← Voltar</button>
+        <button class="btn" id="btnNext" type="button"><span class="lbl">Avançar</span> <span class="ar"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 7h10M8 3l4 4-4 4"/></svg></span></button>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer class="bleed" id="foot">
+  <div class="wrap pad">
+    <div class="grid">
+      <div class="call">
+        <span class="logo-img" role="img" aria-label="Mônaco Ambientes"></span>
+        <h3>Vamos desenhar o seu próximo ambiente?</h3>
+        <a class="btn light" href="#orcamento">Faça seu projeto <span class="ar"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11L11 3M5 3h6v6"/></svg></span></a>
+      </div>
+      <div><h4>Ambientes</h4><ul id="footAmb"></ul></div>
+      <div><h4>Institucional</h4><ul><li><a href="#sobre">A Mônaco</a></li><li><a href="#orcamento">Faça seu projeto</a></li><li><a href="#pedido">Acompanhe seu pedido</a></li></ul></div>
+      <div><h4>Contato</h4><ul id="footContato"><li>Juiz de Fora · MG</li></ul></div>
+    </div>
+    <div class="big" aria-hidden="true">MÔNACO</div>
+    <div class="legal"><span id="footLegal">Mônaco Ambientes</span><a href="#privacidade">Política de privacidade</a></div>
+  </div>
+</footer>
+
+<div class="lb" id="lb" aria-hidden="true">
+  <img id="lbImg" alt="">
+  <button class="x" id="lbX" aria-label="Fechar">✕</button>
+  <button class="pv" id="lbP" aria-label="Anterior">←</button>
+  <button class="nx" id="lbN" aria-label="Próxima">→</button>
+  <div class="ct" id="lbC"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+<script>
+/* ===== CONFIGURAÇÃO — edite aqui ===== */
+// Campos vazios não aparecem no site (nada é inventado). Preencha para ativar.
+const CONFIG = {
+  empresa: "Mônaco Ambientes",
+  whatsapp: "(32) 99199-6819",   // WhatsApp da Mônaco com DDD
+  endereco: "",    // ainda sem endereço definitivo: quando houver, é só escrever aqui e ele aparece no rodapé
+  instagram: "monacoambientes",
+  cnpj: "44.732.834/0001-67"
+};
+
+const AMBIENTES = [
+  {id:"cozinha", nome:"Cozinha", img:"f40", fotos:["f40","f07","f01","f45","f17","f20","f14","f06","f30"], resumo:"Armários até o teto, ilha e gavetas organizadas para a rotina de quem cozinha.", itens:["Armários aéreos e inferiores","Torre de forno e micro-ondas","Ilha ou península","Organizadores internos"]},
+  {id:"banheiro", nome:"Banheiro", img:"f44", fotos:["f44","f31","f43","f08"], resumo:"Gabinetes e espelheiras resistentes à umidade, com espaço para tudo do dia a dia.", itens:["Gabinete sob a cuba","Espelheira e iluminação","Nichos e torre de toalhas"]},
+  {id:"espacos-comerciais", nome:"Espaços comerciais", img:"f02", fotos:["f02"], resumo:"Recepções, balcões, consultórios e lojas pensados para o fluxo de clientes e da equipe.", itens:["Balcão de atendimento","Expositores e prateleiras","Consultórios e escritórios"]},
+  {id:"studio", nome:"Studio", img:"f19", fotos:["f19","f16","f14"], resumo:"Cama, armário e cozinha integrados para aproveitar cada centímetro de um espaço compacto.", itens:["Cozinha compacta integrada ao ambiente","Aproveitamento inteligente de cada espaço","Soluções funcionais para o dia a dia","Divisores inteligentes"]},
+  {id:"home-office", nome:"Home office", img:"f04", fotos:["f04","f09","f33","f11","f15"], resumo:"Bancada na altura certa, fios escondidos e prateleiras para trabalhar com conforto.", itens:["Bancada com passagem de fios","Gaveteiro e arquivo","Estante e nichos"]},
+  {id:"lavanderia", nome:"Lavanderia", img:"f21", fotos:["f21","f03"], resumo:"Marcenaria que embute as máquinas, organiza os produtos de limpeza e cria lugar certo para cabides, varal e roupas.", itens:["Armário para lavadora e secadora","Nichos organizadores","Organização dos produtos de limpeza","Espaço para cabides, varal e roupas"]},
+  {id:"sala", nome:"Sala", img:"f38", fotos:["f38","f50","f39","f42","f25","f36","f05","f13"], resumo:"Painel de TV, rack, estantes e aparadores que organizam a sala e recebem bem as visitas.", itens:["Painel e rack de TV","Estante e aparador","Buffet e cristaleira"]},
+  {id:"dormitorio", nome:"Dormitório", img:"f35", fotos:["f35","f26","f32","f24","f27","f29","f47","f48","f41","f22","f34"], resumo:"Guarda-roupas, cabeceiras e painéis sob medida, com organização interna pensada para as suas roupas e a sua rotina.", itens:["Guarda-roupa com portas de correr ou de abrir","Portas com espelho ou vidro","Cabeceira e painéis","Organização interna sob medida"]}
+];
+const GALERIA = [["f49","Painel e armário"],["f35","Dormitório"],["f47","Dormitório"],["f45","Varanda gourmet"],["f41","Armário"],["f30","Cozinha gourmet"],["f46","Marcenaria sob medida"],["f13","Sala de jantar"],["f48","Dormitório"],["f22","Armário"],["f09","Home office"],["f24","Dormitório"],["f23","Adega"],["f32","Dormitório"],["f11","Home office"],["f18","Armários"]];
+
+const STEPS = [
+  {id:"perfil", tipo:"escolha", titulo:"Primeiro, queremos saber um pouco mais sobre você", img:"f39", lado:"Olá, vamos tornar o seu projeto uma realidade.",
+   opcoes:[["cliente","Sou cliente","Quero móveis para minha casa ou empresa"],["especificador","Sou arquiteto ou designer","Estou especificando para um cliente"],["empresa","Construtora ou imobiliária","Projeto para unidades ou empreendimento"]]},
+  {id:"nome", tipo:"texto", titulo:"Conte mais sobre você! Qual é o seu nome completo?", placeholder:"Seu nome completo", img:"f13", lado:"Vamos deixar a sua casa ainda mais bonita."},
+  {id:"whats", tipo:"tel", titulo:"Olá, {nome}! Qual é o seu WhatsApp?", ajuda:"É por ele que o projetista vai falar com você.", placeholder:"(32) 99999-9999", img:"f35", lado:"Vamos encontrar um especialista para te ajudar."},
+  {id:"email", tipo:"email", titulo:"Qual o seu melhor e-mail para contato?", placeholder:"voce@email.com", lgpd:true, img:"f27", lado:"Seja bem-vindo(a)!"},
+  {id:"ambientes", tipo:"multi", titulo:"Qual ambiente vai ganhar móveis novos?", ajuda:"Você pode selecionar mais de uma opção.", img:"f01", lado:"Qual espaço vamos transformar?",
+   opcoes: AMBIENTES.map(a=>[a.id,a.nome,a.img]).concat([["closet","Closet","f24"],["casa-completa","Casa completa","f16"],["outro","Outro","f46"]])},
+  {id:"tipo", tipo:"escolha", titulo:"Que tipo de projeto você tem em mente?", tituloEsp:"Que tipo de projeto é este?", img:"f16", lado:"Cada projeto começa de um jeito.",
+   opcoes:[["novo","Imóvel novo","Vou mobiliar pela primeira vez"],["reforma","Reforma","O espaço vai passar ou está passando por obra"],["renovacao","Renovação dos móveis","Quero trocar ou completar o que já existe"],["outro","Outro","Explico na próxima etapa"]]},
+  {id:"projeto", tipo:"area", titulo:"Conte um pouco sobre o projeto", ajuda:"O que você pretende fazer, medidas aproximadas, estilo ou o que não pode faltar.", placeholder:"Ex.: cozinha em L com ilha, armários até o teto e torre para forno. Apartamento novo, cerca de 12 m².", img:"f40", lado:"Cada detalhe ajuda no desenho."},
+  {id:"cidade", tipo:"texto", titulo:"Em qual cidade fica o imóvel?", placeholder:"Ex.: Juiz de Fora - MG", img:"f11", lado:"Atendemos toda a região Sudeste."},
+  {id:"prazo", tipo:"escolha", titulo:"Para quando você quer ter os móveis prontinhos e instalados?", tituloEsp:"Para quando o cliente quer os móveis instalados?", img:"f31", lado:"Não se preocupe, nossos projetistas ajudam em cada etapa.",
+   opcoes:[["imediato","Imediatamente"],["3m","Em até 3 meses"],["6m","Em até 6 meses"],["12m","Em até 12 meses"],["1a","Mais de 1 ano"]]},
+  {id:"invest", tipo:"escolha", titulo:"Quanto você deseja investir para realizar o seu projeto?", tituloEsp:"Quanto o cliente deseja investir no projeto?", img:"f33", lado:"Planejamos dentro do seu orçamento.",
+   opcoes:[["ate-20","Até R$ 20 mil"],["20-40","De R$ 20 mil a R$ 40 mil"],["40-60","De R$ 40 mil a R$ 60 mil"],["60+","Acima de R$ 60 mil"],["conversar","Prefiro conversar"]]},
+  {id:"planta", tipo:"arquivo", titulo:"Tem fotos, planta ou referências do espaço?", ajuda:"Opcional. Selecione o que você tem para não esquecer. O envio dos arquivos é feito por você, na conversa do WhatsApp, logo depois da mensagem.", img:"f12", lado:"Quanto mais detalhes, melhor o projeto."},
+  {id:"resumo", tipo:"resumo", titulo:"Confira o seu pedido", img:"f25", lado:"Falta só um passo: o WhatsApp."}
+];
+
+/* ===== base ===== */
+const $=s=>document.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pad=n=>String(n).padStart(2,"0");
+const SS=id=>`img/${id}-s.webp 720w, img/${id}.webp 1800w`;
+const ARROW='<svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11L11 3M5 3h6v6"/></svg>';
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const M = !!(window.gsap && window.ScrollTrigger) && !reduce;   // motion ligado?
+const fine = matchMedia("(pointer:fine)").matches;
+if(M) gsap.registerPlugin(ScrollTrigger);
+
+/* rolagem suave */
+let lenis=null;
+if(M && window.Lenis){
+  try{ lenis=new Lenis({lerp:.09,smoothWheel:true}); lenis.on("scroll",ScrollTrigger.update); gsap.ticker.add(t=>lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0); }catch(e){ lenis=null; }
+}
+const toTop=(el,off=0)=>{ if(lenis) lenis.scrollTo(el?el.getBoundingClientRect().top+window.scrollY+off:0,{immediate:true,force:true}); else if(el) window.scrollTo(0,el.getBoundingClientRect().top+scrollY+off); else window.scrollTo(0,0); };
+
+/* separa palavras para a animação de máscara (mantém <strong>) */
+function split(el){
+  if(el.dataset.sp) return; el.dataset.sp=1;
+  const walk=node=>[...node.childNodes].forEach(n=>{
+    if(n.nodeType===3){ const f=document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach(p=>{ if(!p) return; if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(" "));return;}
+        const o=document.createElement("span");o.className="w";const i=document.createElement("span");i.className="wi";i.textContent=p;o.appendChild(i);f.appendChild(o);});
+      n.replaceWith(f);
+    } else if(n.nodeType===1) walk(n);
+  });
+  walk(el);
+}
+$$(".sp").forEach(split);
+
+/* ===== conteúdo gerado ===== */
+$("#mq").innerHTML=[0,1].map(()=>["Tradição em cada detalhe","Excelência em cada ambiente","Feito em Juiz de Fora","Sob medida"].map(t=>`<span>${t}</span>`).join("")).join("");
+$("#megaList").innerHTML=AMBIENTES.map((a,i)=>`<li><a href="#amb-${a.id}" data-i="${i}" class="${i?"":"on"}">${a.nome}<span>→</span></a></li>`).join("");
+$("#megaPv").insertAdjacentHTML("afterbegin",AMBIENTES.map((a,i)=>`<img data-src="img/${a.img}-s.webp" data-srcset="${SS(a.img)}" sizes="45vw" alt="" decoding="async" class="${i?"":"on"}">`).join(""));
+$("#megaTxt").textContent=AMBIENTES[0].resumo;
+$("#mSub").innerHTML=AMBIENTES.map(a=>`<a href="#amb-${a.id}">${a.nome}</a>`).join("");
+$("#hsTot").textContent=pad(AMBIENTES.length);
+$("#footAmb").innerHTML=AMBIENTES.map(a=>`<li><a href="#amb-${a.id}">${a.nome}</a></li>`).join("");
+$("#hsTrack").innerHTML=AMBIENTES.map((a,i)=>`
+  <a class="hs-card" href="#amb-${a.id}">
+    <div class="reveal-img"><img src="img/${a.img}-s.webp" srcset="${SS(a.img)}" sizes="(min-width:1024px) 30vw, 80vw" alt="${esc(a.nome)} planejado(a) pela Mônaco" loading="lazy" decoding="async"></div>
+    <div class="meta"><h3>${a.nome}</h3><span class="n">${pad(i+1)}</span></div>
+    <p>${a.resumo}</p>
+  </a>`).join("")+`<div class="hs-card end"><h3>Seu ambiente não está aqui?</h3><p>Também fazemos closets e casas completas.</p><a class="btn" href="#orcamento">Fazer meu projeto <span class="ar">${ARROW}</span></a></div>`;
+$("#ambList").innerHTML=AMBIENTES.map((a,i)=>`
+  <article class="amb-row" id="amb-${a.id}">
+    <div class="media"><div class="reveal-img" data-ri data-px><img src="img/${a.img}.webp" srcset="${SS(a.img)}" sizes="(min-width:900px) 55vw, 100vw" alt="${esc(a.nome)} planejado(a) pela Mônaco" loading="lazy" decoding="async"></div>${a.fotos.length>1?`<div class="mini">${a.fotos.map((f,k)=>`<button type="button" data-amb="${i}" data-k="${k}" aria-label="Ampliar foto ${k+1} de ${a.nome}"><img src="img/${f}-s.webp" alt="" loading="lazy" decoding="async"></button>`).join("")}</div>`:""}</div>
+    <div class="txt">
+      <span class="kicker" data-rv>${pad(i+1)} · Ambiente planejado</span>
+      <h2 class="sp">${a.nome}</h2>
+      <p class="lead" data-rv>${a.resumo}</p>
+      <ul data-stg>${a.itens.map(x=>`<li>${x}</li>`).join("")}</ul>
+      <div data-rv><a class="btn mag" href="#orcamento" data-pre="${a.id}">Quero um orçamento <span class="ar">${ARROW}</span></a></div>
+    </div>
+  </article>`).join("");
+$("#galRow").innerHTML=GALERIA.map((g,i)=>`<figure data-i="${i}"><img src="img/${g[0]}-s.webp" srcset="${SS(g[0])}" sizes="(min-width:1200px) 760px, 66vw" alt="${g[1]}" loading="lazy" decoding="async" draggable="false"><figcaption>${g[1]}</figcaption></figure>`).join("");
+$$(".sp").forEach(split);
+
+/* ===== cabeçalho ===== */
+const top_=$("#top"); let current="inicio", lastY=0;
+function headerState(){
+  const y=window.scrollY;
+  top_.classList.toggle("solid", current==="orcamento" || current==="privacidade" || y>180 || document.body.classList.contains("mega-open"));
+  const hide = y>500 && y>lastY && !document.body.classList.contains("mega-open") && !document.body.classList.contains("nav-open");
+  top_.classList.toggle("hide", hide);
+  lastY=y;
+}
+window.addEventListener("scroll",headerState,{passive:true});
+
+/* mega-menu com prévia (desktop) */
+const wide=()=>matchMedia("(min-width:1024px)").matches;
+let megaT;
+const openMega=()=>{ if(!wide())return; wake("#megaPv img[data-src]"); clearTimeout(megaT); document.body.classList.add("mega-open"); headerState(); };
+const closeMega=()=>{ megaT=setTimeout(()=>{document.body.classList.remove("mega-open"); headerState();},160); };
+$("#ambLink").addEventListener("mouseenter",openMega); $("#ambLink").addEventListener("mouseleave",closeMega);
+$("#mega").addEventListener("mouseenter",openMega); $("#mega").addEventListener("mouseleave",closeMega);
+$$("#megaList a").forEach(a=>a.addEventListener("mouseenter",()=>{
+  const i=+a.dataset.i; $$("#megaList a").forEach(x=>x.classList.toggle("on",x===a));
+  $$("#megaPv img").forEach((im,k)=>im.classList.toggle("on",k===i)); $("#megaTxt").textContent=AMBIENTES[i].resumo;
+}));
+
+/* menu mobile */
+const burger=$("#burger");
+burger.addEventListener("click",()=>{
+  const o=!document.body.classList.contains("nav-open"); document.body.classList.toggle("nav-open",o); burger.setAttribute("aria-expanded",o);
+  if(lenis) o?lenis.stop():lenis.start();
+  if(o&&M) gsap.from("nav.main > *",{y:40,opacity:0,duration:.8,stagger:.05,ease:"power3.out",delay:.25});
+});
+const closeNav=()=>{document.body.classList.remove("nav-open","mega-open");burger.setAttribute("aria-expanded","false");if(lenis)lenis.start();};
+
+/* botões magnéticos */
+if(fine) document.addEventListener("mousemove",e=>{
+  const b=e.target.closest&&e.target.closest(".mag");
+  $$(".mag.magon").forEach(x=>{ if(x!==b){x.classList.remove("magon");x.style.transform="";}});
+  if(!b||!M) return; const r=b.getBoundingClientRect(); b.classList.add("magon");
+  b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.18}px,${(e.clientY-r.top-r.height/2)*.3}px)`;
+});
+
+/* ===== HERO (slides com cortina lateral) ===== */
+const slides=$$("#hero .slide"), caps=$$("#hero .txt"), hdots=$$("#heroDots button");
+let si=0, heroTl=null, heroProg=null, busy=false;
+function showCap(i,anim){
+  caps.forEach((c,k)=>c.hidden=k!==i);
+  if(!M||!anim) return;
+  const c=caps[i];
+  gsap.fromTo(c.querySelectorAll(".wi"),{yPercent:115},{yPercent:0,duration:1.2,ease:"power4.out",stagger:.06,delay:.15});
+  gsap.fromTo(c.querySelectorAll(".kicker,p,.more"),{y:24,opacity:0},{y:0,opacity:1,duration:1,ease:"power3.out",stagger:.08,delay:.45});
+}
+function runProgress(){
+  if(heroProg) heroProg.kill();
+  hdots.forEach((d,k)=>{d.classList.toggle("on",k===si);d.querySelector("i").style.setProperty("--p",k<si?1:0)});
+  if(!M) return;
+  heroProg=gsap.fromTo(hdots[si].querySelector("i"),{"--p":0},{"--p":1,duration:6.5,ease:"none",onComplete:()=>goSlide(si+1)});
+}
+function goSlide(n){
+  if(busy) return; n=(n+slides.length)%slides.length; if(n===si && heroProg) return;
+  const prev=slides[si], next=slides[n]; si=n;
+  if(!M){ slides.forEach((s,k)=>s.classList.toggle("on",k===n)); showCap(n,false); runProgress(); return; }
+  wake("#hero img[data-src]");
+  busy=true;
+  gsap.set(next,{zIndex:3,clipPath:"inset(0 0 0 100%)"});
+  gsap.timeline({onComplete:()=>{ prev.classList.remove("on"); gsap.set(prev,{clipPath:"inset(0 0 0 100%)",zIndex:1}); next.classList.add("on"); gsap.set(next,{zIndex:2}); busy=false; }})
+    .to(caps[[...slides].indexOf(prev)].children,{y:-30,opacity:0,duration:.5,ease:"power2.in",stagger:.04},0)
+    .to(next,{clipPath:"inset(0 0 0 0%)",duration:1.4,ease:"expo.inOut"},0.1)
+    .fromTo(next.querySelector("img"),{scale:1.25,xPercent:8},{scale:1,xPercent:0,duration:1.8,ease:"expo.out"},0.1)
+    .to(prev.querySelector("img"),{xPercent:-12,duration:1.4,ease:"expo.inOut"},0.1)
+    .add(()=>{ gsap.set(caps[[...slides].indexOf(prev)].children,{clearProps:"all"}); gsap.set(prev.querySelector("img"),{clearProps:"all"}); showCap(n,true); },0.9);
+  runProgress();
+}
+hdots.forEach(d=>d.addEventListener("click",()=>goSlide(+d.dataset.i)));
+
+/* ===== animações por página ===== */
+let ctx=null, mm=null;
+function animateView(name){
+  if(ctx) ctx.revert(); if(mm) mm.revert();
+  if(heroProg){heroProg.kill();heroProg=null;}
+  if(!M) return;
+  const root=$("#v-"+name);
+  ctx=gsap.context(()=>{
+    // títulos: palavras sobem da máscara
+    $$(".sp",root).forEach(el=>{ if(el.closest("#hero")) return;
+      gsap.from(el.querySelectorAll(".wi"),{yPercent:115,duration:1.25,ease:"power4.out",stagger:.045,scrollTrigger:{trigger:el,start:"top 88%"}});
+    });
+    // blocos sobem com fade (como a Italínea, mais suave)
+    $$("[data-rv]",root).forEach(el=>gsap.from(el,{y:70,opacity:0,duration:1.3,ease:"power3.out",scrollTrigger:{trigger:el,start:"top 92%"}}));
+    // grupos em sequência
+    $$("[data-stg]",root).forEach(g=>gsap.from(g.children,{y:60,opacity:0,duration:1.1,ease:"power3.out",stagger:.1,scrollTrigger:{trigger:g,start:"top 85%"}}));
+    // fotos abrem como cortina + leve zoom
+    $$("[data-ri]",root).forEach(w=>{
+      const tl=gsap.timeline({scrollTrigger:{trigger:w,start:"top 85%"}});
+      tl.from(w,{clipPath:"inset(100% 0% 0% 0%)",duration:1.5,ease:"expo.inOut"}).from(w.querySelector("img"),{scale:1.35,duration:2,ease:"expo.out"},0.2);
+    });
+    // paralaxe nas fotos
+    $$("[data-px] img",root).forEach(im=>gsap.fromTo(im,{yPercent:-7},{yPercent:7,ease:"none",scrollTrigger:{trigger:im.parentElement,start:"top bottom",end:"bottom top",scrub:true}}));
+    $$("[data-bgpx] img",root).forEach(im=>gsap.fromTo(im,{yPercent:-9},{yPercent:9,ease:"none",scrollTrigger:{trigger:im.closest("section,.cta-band"),start:"top bottom",end:"bottom top",scrub:true}}));
+    // banners de página: zoom de entrada + paralaxe
+    $$("[data-bnpx]",root).forEach(b=>{
+      gsap.from(b.querySelector("img"),{scale:1.2,duration:2.2,ease:"expo.out"});
+      gsap.to(b,{yPercent:18,ease:"none",scrollTrigger:{trigger:b.parentElement,start:"top top",end:"bottom top",scrub:true}});
+      gsap.from(b.parentElement.querySelector(".kicker"),{y:20,opacity:0,duration:1,delay:.3,ease:"power3.out"});
+    });
+    // comparativo: cartões entram de lados opostos
+    $$("[data-from]",root).forEach(c=>gsap.from(c,{x:c.dataset.from==="left"?-90:90,opacity:0,duration:1.4,ease:"power3.out",scrollTrigger:{trigger:c,start:"top 85%"}}));
+    // ícones se desenham
+    $$(".feat svg",root).forEach(s=>{ $$("path,rect,circle",s).forEach(p=>{const L=p.getTotalLength?p.getTotalLength():120; gsap.fromTo(p,{strokeDasharray:L,strokeDashoffset:L},{strokeDashoffset:0,duration:1.8,ease:"power2.inOut",scrollTrigger:{trigger:s,start:"top 88%"}});}); });
+
+    if(name==="inicio"){
+      const hero=$("#hero");
+      gsap.to(hero.querySelectorAll(".slide .img"),{yPercent:16,ease:"none",scrollTrigger:{trigger:hero,start:"top top",end:"bottom top",scrub:true}});
+      gsap.to(hero.querySelector(".cap"),{yPercent:-30,opacity:0,ease:"none",scrollTrigger:{trigger:hero,start:"top top",end:"75% top",scrub:true}});
+      showCap(si,true); runProgress();
+      // como funciona: linha se desenha e etapas acendem
+      gsap.to("#howFill",{scaleY:1,ease:"none",scrollTrigger:{trigger:"#howList",start:"top 60%",end:"bottom 60%",scrub:true}});
+      $$("#howList li").forEach(li=>ScrollTrigger.create({trigger:li,start:"top 62%",onEnter:()=>li.classList.add("on"),onLeaveBack:()=>li.classList.remove("on")}));
+      // galeria entra deslizando
+      gsap.from("#galRow figure",{x:160,opacity:0,duration:1.4,ease:"power3.out",stagger:.08,scrollTrigger:{trigger:"#gal",start:"top 85%"}});
+      // rodapé: logo gigante sobe
+      gsap.from("#foot .big",{yPercent:60,opacity:0,ease:"none",scrollTrigger:{trigger:"#foot",start:"top bottom",end:"bottom bottom",scrub:true}});
+    }
+    if(name==="sobre"){
+      gsap.to("#storyRail",{scaleY:1,ease:"none",scrollTrigger:{trigger:"#story",start:"top 70%",end:"bottom 70%",scrub:true}});
+      $$("#story .num").forEach(n=>gsap.from(n,{y:80,opacity:0,duration:1.4,ease:"power3.out",scrollTrigger:{trigger:n,start:"top 90%"}}));
+    }
+  },document.body);
+
+  // ambientes deslizando na horizontal (desktop) / arrastando (celular)
+  mm=gsap.matchMedia();
+  if(name==="inicio") mm.add("(min-width:1024px)",()=>{
+    const track=$("#hsTrack"), sec=$("#hsSec");
+    const dist=()=>track.scrollWidth-window.innerWidth;
+    const tw=gsap.to(track,{x:()=>-dist(),ease:"none",scrollTrigger:{trigger:sec,start:"top top",end:()=>"+="+dist(),pin:true,scrub:1,invalidateOnRefresh:true,anticipatePin:1,
+      onUpdate:s=>{ const N=AMBIENTES.length, k=Math.min(N,Math.max(1,Math.round(s.progress*(N-1))+1)); $("#hsNum").textContent=pad(k); $("#hsBar").style.transform=`scaleX(${Math.max(.14,s.progress)})`; }}});
+    $$("#hsTrack .hs-card img").forEach(im=>gsap.fromTo(im,{xPercent:-8,scale:1.15},{xPercent:8,scale:1.15,ease:"none",scrollTrigger:{trigger:im.closest(".hs-card"),containerAnimation:tw,start:"left right",end:"right left",scrub:true}}));
+  });
+  requestAnimationFrame(()=>ScrollTrigger.refresh());
+}
+
+/* ===== rotas com cortina ===== */
+const VIEWS=["inicio","sobre","ambientes","pedido","orcamento","privacidade"];
+const curtain=$("#curtain");
+function parse(){ let h=(location.hash||"").slice(1), target=null; if(h.startsWith("amb-")){target=h;h="ambientes";} if(!VIEWS.includes(h))h="inicio"; return {h,target}; }
+function swap(h,target){
+  if(current==="orcamento"&&h!=="orcamento"){ const f=qBox.querySelector(".field"), c=qBox.querySelector("#lgpd"); if(f) R[STEPS[idx].id]=f.value.trim(); if(c) R.lgpd=c.checked; }  // guarda o que estava sendo digitado
+  current=h;
+  VIEWS.forEach(v=>$("#v-"+v).hidden=v!==h);
+  $("#foot").hidden = h==="orcamento";
+  $$("nav.main a[data-route]").forEach(a=>a.dataset.route===h?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+  closeNav(); document.body.classList.remove("mega-open");
+  if(h==="orcamento") renderStep(true);
+  if(lenis&&lenis.resize) lenis.resize();
+  toTop(null); lastY=0;
+  animateView(h);
+  headerState();
+  if(target){ const el=document.getElementById(target); if(el) setTimeout(()=>{ if(M) ScrollTrigger.refresh(); toTop(el,-100); },60); }
+}
+function route(){
+  const {h,target}=parse();
+  if(!M){ swap(h,target); return; }
+  if(h===current && target){ const el=document.getElementById(target); if(el){ closeNav(); document.body.classList.remove("mega-open"); const y=el.getBoundingClientRect().top+window.scrollY-100; if(lenis){ lenis.resize&&lenis.resize(); requestAnimationFrame(()=>lenis.scrollTo(y,{duration:1.4,force:true})); } else window.scrollTo({top:y,behavior:"smooth"}); return; } }
+  gsap.timeline()
+    .fromTo(curtain,{yPercent:100},{yPercent:0,duration:.7,ease:"expo.inOut"})
+    .fromTo("#cLogo",{y:30,opacity:0},{y:0,opacity:1,duration:.5,ease:"power3.out"},"-=.25")
+    .add(()=>swap(h,target))
+    .to("#cLogo",{y:-20,opacity:0,duration:.35,ease:"power2.in"},"+=.15")
+    .to(curtain,{yPercent:-100,duration:.9,ease:"expo.inOut"},"-=.1");
+}
+window.addEventListener("hashchange",route);
+
+/* ===== galeria: arrastar + cursor + ampliar ===== */
+const gal=$("#gal"), cur=$("#cursor");
+let down=false,sx=0,sl=0,moved=0,vel=0,lastX=0,raf=0;
+gal.addEventListener("pointerdown",e=>{ if(e.pointerType!=="mouse")return; down=true;moved=0;sx=e.clientX;sl=gal.scrollLeft;lastX=e.clientX;gal.classList.add("drag");cancelAnimationFrame(raf); });
+window.addEventListener("pointermove",e=>{ if(!down)return; const dx=e.clientX-sx; moved=Math.max(moved,Math.abs(dx)); gal.scrollLeft=sl-dx; vel=e.clientX-lastX; lastX=e.clientX; });
+window.addEventListener("pointerup",()=>{ if(!down)return; down=false; gal.classList.remove("drag");
+  const glide=()=>{ vel*=.94; gal.scrollLeft-=vel; if(Math.abs(vel)>.4) raf=requestAnimationFrame(glide); }; glide(); });
+if(fine&&M){
+  const qx=gsap.quickTo(cur,"x",{duration:.5,ease:"power3"}), qy=gsap.quickTo(cur,"y",{duration:.5,ease:"power3"});
+  window.addEventListener("mousemove",e=>{qx(e.clientX);qy(e.clientY);});
+  gal.addEventListener("mouseenter",()=>cur.classList.add("on")); gal.addEventListener("mouseleave",()=>cur.classList.remove("on"));
+}
+const lb=$("#lb"), lbImg=$("#lbImg"); let li=0;
+let LB=GALERIA;
+function lbShow(i){ li=(i+LB.length)%LB.length; lbImg.src=`img/${LB[li][0]}.webp`; lbImg.alt=LB[li][1]; $("#lbC").textContent=`${pad(li+1)} / ${pad(LB.length)} · ${LB[li][1]}`;
+  if(M) gsap.fromTo(lbImg,{opacity:0,scale:.96},{opacity:1,scale:1,duration:.7,ease:"expo.out"}); }
+function lbOpen(list,i){ LB=list; lbShow(i); lb.classList.add("on"); lb.setAttribute("aria-hidden","false"); if(lenis)lenis.stop(); }
+gal.addEventListener("click",e=>{ const f=e.target.closest("figure"); if(!f||moved>6)return; lbOpen(GALERIA,+f.dataset.i); });
+$("#ambList").addEventListener("click",e=>{ const b=e.target.closest(".mini button"); if(!b)return; const a=AMBIENTES[+b.dataset.amb]; lbOpen(a.fotos.map(f=>[f,a.nome]),+b.dataset.k); });
+const lbClose=()=>{lb.classList.remove("on");lb.setAttribute("aria-hidden","true");if(lenis)lenis.start();};
+$("#lbX").addEventListener("click",lbClose); lb.addEventListener("click",e=>{if(e.target===lb)lbClose();});
+$("#lbP").addEventListener("click",()=>lbShow(li-1)); $("#lbN").addEventListener("click",()=>lbShow(li+1));
+document.addEventListener("keydown",e=>{ if(!lb.classList.contains("on"))return; if(e.key==="Escape")lbClose(); if(e.key==="ArrowLeft")lbShow(li-1); if(e.key==="ArrowRight")lbShow(li+1); });
+
+/* ===== FAQ com abertura suave ===== */
+$$("#faq details").forEach(d=>{
+  const s=d.querySelector("summary"), a=d.querySelector(".ans");
+  s.addEventListener("click",e=>{ if(!M)return; e.preventDefault();
+    if(d.open){ gsap.to(a,{height:0,duration:.5,ease:"power3.inOut",onComplete:()=>{d.open=false;gsap.set(a,{clearProps:"height"});ScrollTrigger.refresh();}}); }
+    else{ d.open=true; gsap.from(a,{height:0,duration:.6,ease:"power3.out",onComplete:()=>ScrollTrigger.refresh()}); }
+  });
+});
+
+
+
+/* ===== Jornada de orçamento ===== */
+let idx=0; const R={ambientes:[],arquivos:[]};
+const qBox=$("#qBox"), qErr=$("#qErr"), btnNext=$("#btnNext"), btnBack=$("#btnBack"), jIms=$("#jIms");
+const total=STEPS.length-1;
+const fmtTel=v=>{const d=v.replace(/\D/g,"").slice(0,11);if(d.length<=2)return d.length?"("+d:"";if(d.length<=6)return `(${d.slice(0,2)}) ${d.slice(2)}`;if(d.length<=10)return `(${d.slice(0,2)}) ${d.slice(2,6)}-${d.slice(6)}`;return `(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}`};
+const titulo=s=>((R.perfil&&R.perfil!=="cliente"&&s.tituloEsp)?s.tituloEsp:s.titulo).replace("{nome}",esc((R.nome||"").split(" ")[0]));
+const label=(id,v)=>{const s=STEPS.find(x=>x.id===id);const o=s&&s.opcoes.find(x=>x[0]===v);return o?o[1]:v};
+let curImg="f39", dir=1;
+
+/* WhatsApp da Mônaco: aceita o número com ou sem 55 e com qualquer pontuação */
+const WA=(()=>{ let d=String(CONFIG.whatsapp||"").replace(/\D/g,""); if(d.length===10||d.length===11) d="55"+d; return (d.length===12||d.length===13)&&d.startsWith("55")?d:""; })();
+const WA_TXT=WA?fmtTel(WA.slice(2)):"";
+const PERFIL_MSG={cliente:"Cliente final",especificador:"Arquiteto ou designer",empresa:"Construtora ou imobiliária"};
+const plural=n=>n===1?"1 arquivo":n+" arquivos";
+/* Mensagem que abre pronta no WhatsApp */
+function mensagem(){
+  const L=[["Nome",R.nome],["Telefone",R.whats],["E-mail",R.email],["Perfil",PERFIL_MSG[R.perfil]],
+    ["Ambiente",R.ambientes.map(a=>label("ambientes",a)).join(", ")],
+    ["Tipo de projeto",R.tipo&&label("tipo",R.tipo)],
+    ["Projeto",(R.projeto||"").replace(/\s*\n+\s*/g," ").trim()],
+    ["Cidade",R.cidade],["Prazo desejado",R.prazo&&label("prazo",R.prazo)],
+    ["Investimento previsto",R.invest&&label("invest",R.invest)]];
+  let t="Olá! Gostaria de conversar sobre meu projeto com a Mônaco Ambientes Planejados.\n\n"+L.map(x=>`${x[0]}: ${x[1]||"não informado"}`).join("\n");
+  if(R.arquivos.length) t+=`\nArquivos: vou enviar ${plural(R.arquivos.length)} nesta conversa.`;
+  return t+"\n\nGostaria de dar continuidade ao meu atendimento.";
+}
+/* Conferência final: devolve a primeira etapa obrigatória sem resposta válida (ou -1) */
+let revisando=false;
+function pendente(){
+  const ok={perfil:!!R.perfil, nome:(R.nome||"").trim().split(/\s+/).length>=2, whats:(R.whats||"").replace(/\D/g,"").length>=10,
+    email:/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(R.email||"")&&!!R.lgpd, ambientes:R.ambientes.length>0, tipo:!!R.tipo,
+    projeto:(R.projeto||"").trim().length>=10, cidade:(R.cidade||"").trim().length>=3, prazo:!!R.prazo, invest:!!R.invest};
+  return STEPS.findIndex(s=>s.id in ok&&!ok[s.id]);
+}
+/* Rodapé: só mostra o que está preenchido na CONFIGURAÇÃO */
+(()=>{ const ul=$("#footContato"), add=h=>ul.insertAdjacentHTML("beforeend",h);
+  if(CONFIG.endereco) add(`<li>${esc(CONFIG.endereco)}</li>`);
+  if(WA) add(`<li><a href="https://wa.me/${WA}" target="_blank" rel="noopener">WhatsApp ${WA_TXT}</a></li>`);
+  if(CONFIG.instagram){ const u=String(CONFIG.instagram).replace(/^@/,"").trim(); add(`<li><a href="https://www.instagram.com/${encodeURIComponent(u)}/" target="_blank" rel="noopener">Instagram @${esc(u)}</a></li>`); }
+  add(`<li><a href="#orcamento">Atendimento pelo formulário</a></li>`);
+  if(WA) $("#faqWa").innerHTML=`<a href="https://wa.me/${WA}" target="_blank" rel="noopener">WhatsApp ${WA_TXT}</a>`;
+  $("#footLegal").textContent=CONFIG.empresa+(CONFIG.cnpj?` · CNPJ ${CONFIG.cnpj}`:"");
+})();
+
+/* ===== Acompanhe seu pedido: consulta pelo WhatsApp ===== */
+const trkNome=$("#trkNome"), trkCod=$("#trkCod"), trkBtn=$("#trkBtn"), trackErr=$("#trackErr");
+function trkLink(){ const n=trkNome.value.trim(), c=trkCod.value.trim();
+  trkBtn.href=`https://wa.me/${WA}?text=`+encodeURIComponent("Olá! Gostaria de saber o andamento do meu pedido com a Mônaco Ambientes Planejados.\n\nNome: "+n+(c?"\nContrato/pedido: "+c:"")); }
+$("#trkNum").textContent=WA_TXT; trkLink();
+[trkNome,trkCod].forEach(i=>i.addEventListener("input",()=>{ trackErr.textContent=""; trkLink(); }));
+trkBtn.addEventListener("click",e=>{
+  if(trkNome.value.trim().split(/\s+/).filter(Boolean).length<2){ e.preventDefault(); trackErr.textContent="Digite seu nome completo para a equipe localizar o pedido."; trkNome.focus(); return; }
+  trkLink();
+});
+$("#trackForm").addEventListener("submit",e=>{ e.preventDefault(); trkBtn.click(); });
+
+function sideImage(name){
+  if(name===curImg) return; curImg=name;
+  const im=document.createElement("img"); im.src=`img/${name}.webp`; im.srcset=SS(name); im.sizes="(min-width:900px) 42vw, 100vw"; im.alt=""; jIms.appendChild(im);
+  if(!M){ [...jIms.children].slice(0,-1).forEach(x=>x.remove()); return; }
+  gsap.fromTo(im,{clipPath:dir>0?"inset(100% 0 0 0)":"inset(0 0 100% 0)",scale:1.2},{clipPath:"inset(0% 0 0 0)",scale:1,duration:1.3,ease:"expo.inOut",onComplete:()=>[...jIms.children].slice(0,-1).forEach(x=>x.remove())});
+}
+function renderStep(anim=true){
+  const s=STEPS[idx]; qErr.textContent="";
+  sideImage(s.img);
+  const side=$("#jSide"); side.removeAttribute("data-sp"); side.textContent=s.lado; split(side);
+  $("#progLabel").textContent = s.tipo==="resumo" ? "Revisão final" : `Etapa ${pad(idx+1)} de ${pad(total)}`;
+  $("#progBar").style.transform=`scaleX(${s.tipo==="resumo"?1:idx/total})`;
+  btnBack.style.visibility = idx===0 ? "hidden" : "visible";
+  btnNext.hidden = s.tipo==="escolha"||s.tipo==="resumo";
+  btnNext.querySelector(".lbl").textContent = s.id==="planta" ? (R.arquivos.length?"Avançar":"Pular esta etapa") : "Avançar";
+  let h=`<h3 class="qt">${titulo(s)}</h3>${s.ajuda?`<p class="hint">${s.ajuda}</p>`:""}`;
+  if(s.tipo==="escolha"){
+    h+=`<div class="opts${s.opcoes.length>3?" cards":""}">${s.opcoes.map(o=>`<button type="button" class="opt" data-v="${o[0]}" aria-pressed="${R[s.id]===o[0]}"><span class="ck">${R[s.id]===o[0]?"✓":""}</span><span>${o[1]}${o[2]?`<small>${o[2]}</small>`:""}</span></button>`).join("")}</div>`;
+  } else if(s.tipo==="multi"){
+    h+=`<div class="opts thumbs">${s.opcoes.map(o=>{const on=R.ambientes.includes(o[0]);return `<button type="button" class="opt th${o[2]?"":" noimg"}" data-v="${o[0]}" aria-pressed="${on}">${o[2]?`<span class="im"><img src="img/${o[2]}-s.webp" alt="" decoding="async"></span>`:""}<span class="lb2"><span>${o[1]}</span><span class="ck">${on?"✓":""}</span></span></button>`}).join("")}</div>`;
+  } else if(["texto","tel","email"].includes(s.tipo)){
+    h+=`<input class="field" id="in-${s.id}" type="${s.tipo==="texto"?"text":s.tipo}" placeholder="${s.placeholder||""}" value="${esc(R[s.id]||"")}" ${s.tipo==="tel"?'inputmode="numeric"':""} autocomplete="${{nome:"name",email:"email",whats:"tel"}[s.id]||"address-level2"}">`;
+    if(s.lgpd) h+=`<label class="consent"><input type="checkbox" id="lgpd" ${R.lgpd?"checked":""}><span>Autorizo a ${CONFIG.empresa} a usar meus dados para entrar em contato sobre este projeto, conforme a <a href="#privacidade">política de privacidade</a>.</span></label>`;
+  } else if(s.tipo==="area"){
+    h+=`<textarea class="field area" id="in-${s.id}" rows="6" maxlength="500" placeholder="${esc(s.placeholder||"")}" aria-label="${esc(s.titulo)}">${esc(R[s.id]||"")}</textarea><p class="count" aria-hidden="true"><span id="cnt">${(R[s.id]||"").length}</span>/500</p>`;
+  } else if(s.tipo==="arquivo"){
+    h+=`<label class="dz" id="dz"><b>${R.arquivos.length?"Selecionar mais arquivos":"Selecionar arquivos"}</b><span class="hint">Fotos, PDF, documentos ou arquivos de projeto · ou arraste para cá</span><input id="fileIn" type="file" multiple accept="image/*,.heic,.pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.txt,.dwg,.dxf,.skp,.zip" hidden></label>`;
+    if(R.arquivos.length) h+=`<ul class="files">${R.arquivos.map((f,i)=>`<li><span>📎 ${esc(f)}</span><button type="button" class="rm" data-i="${i}" aria-label="Remover ${esc(f)}">×</button></li>`).join("")}</ul>
+      <p class="notice">${R.arquivos.length===1?"Este arquivo não segue":"Estes arquivos não seguem"} pelo link do WhatsApp. No último passo você vai ver como enviar na conversa.</p>`;
+  } else {
+    const n=R.arquivos.length;
+    const linhas=[["Nome",R.nome],["Telefone",R.whats],["E-mail",R.email||"Não informado"],["Perfil",PERFIL_MSG[R.perfil]],["Ambiente",R.ambientes.map(a=>label("ambientes",a)).join(", ")],["Tipo de projeto",R.tipo&&label("tipo",R.tipo)],["Projeto",R.projeto],["Cidade",R.cidade],["Prazo desejado",R.prazo&&label("prazo",R.prazo)],["Investimento previsto",R.invest&&label("invest",R.invest)],["Arquivos",n?`${plural(n)} para enviar no WhatsApp`:"Nenhum"]];
+    h+=`<p class="hint">${WA?"O botão abre o WhatsApp da Mônaco com a mensagem pronta. Ela só é enviada quando você tocar em enviar por lá.":"Revise os dados e copie a mensagem pronta para enviar à Mônaco."}</p>
+      <dl class="summary">${linhas.map(l=>`<dt>${l[0]}</dt><dd>${esc(l[1]||"—")}</dd>`).join("")}</dl>
+      ${n?`<div class="filebox"><b>Envie também ${n===1?"o arquivo":"os arquivos"} na conversa</b><p>${n===1?"O arquivo que você selecionou não vai":"Os "+n+" arquivos que você selecionou não vão"} junto com a mensagem. Depois de ${WA?"abrir o WhatsApp":"enviar a mensagem"}, anexe na conversa:</p><ul class="files">${R.arquivos.map(f=>`<li><span>📎 ${esc(f)}</span></li>`).join("")}</ul></div>`:""}
+      <div class="row">${WA?`<a class="btn final" id="btnWa" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent(mensagem())}"><span>Finalizar e entrar em contato pelo WhatsApp</span> <span class="ar">${ARROW}</span></a>`:""}<button type="button" class="btn${WA?" ghost":""}" id="btnCopy"><span class="lbl">Copiar mensagem</span> <span class="ar">⧉</span></button><button type="button" class="back" id="btnRestart">Recomeçar</button></div>
+      <p class="notice" id="waAfter" hidden>No WhatsApp, toque em enviar para a mensagem chegar à Mônaco.${n?` Em seguida, anexe ${n===1?"o arquivo":"os "+n+" arquivos"} na mesma conversa.`:""}</p>
+      ${WA?`<p class="wa-note">Se o WhatsApp não abrir, chame a Mônaco no <b>${WA_TXT}</b> e cole a mensagem copiada.</p>`:`<p class="notice">O atendimento pelo WhatsApp ainda não está ativo neste site.</p>`}`;
+  }
+  qBox.innerHTML=h; split(qBox.querySelector(".qt")); bind(s);
+  if(M&&anim){
+    gsap.fromTo(qBox.querySelectorAll(".qt .wi"),{yPercent:115},{yPercent:0,duration:1,ease:"power4.out",stagger:.035});
+    gsap.fromTo(qBox.querySelectorAll(".hint,.opt,.field,.count,.consent,.dz,.files,.summary,.filebox,.row,.notice:not([hidden]),.wa-note"),{y:34,opacity:0},{y:0,opacity:1,duration:.8,ease:"power3.out",stagger:.05,delay:.15});
+    gsap.fromTo(side.querySelectorAll(".wi"),{yPercent:115},{yPercent:0,duration:1.1,ease:"power4.out",stagger:.04,delay:.3});
+  }
+}
+function bind(s){
+  qBox.querySelectorAll(".opt").forEach(b=>b.addEventListener("click",()=>{
+    const v=b.dataset.v;
+    if(s.tipo==="escolha"){ R[s.id]=v; qBox.querySelectorAll(".opt").forEach(x=>{const on=x===b;x.setAttribute("aria-pressed",on);x.querySelector(".ck").textContent=on?"✓":""}); setTimeout(next,320); }
+    else{ const i=R.ambientes.indexOf(v); i>=0?R.ambientes.splice(i,1):R.ambientes.push(v); b.setAttribute("aria-pressed",i<0); b.querySelector(".ck").textContent=i<0?"✓":""; qErr.textContent="";
+      if(M) gsap.fromTo(b.querySelector(".ck"),{scale:.4},{scale:1,duration:.5,ease:"back.out(3)"}); }
+  }));
+  const inp=qBox.querySelector(".field");
+  if(inp){ setTimeout(()=>inp.focus({preventScroll:true}),400); if(s.tipo==="tel")inp.addEventListener("input",()=>inp.value=fmtTel(inp.value));
+    inp.addEventListener("input",()=>{ qErr.textContent=""; const c=qBox.querySelector("#cnt"); if(c)c.textContent=inp.value.length; });
+    if(inp.tagName==="INPUT") inp.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();next();}}); }
+  qBox.querySelectorAll(".files .rm").forEach(b=>b.addEventListener("click",()=>{ R.arquivos.splice(+b.dataset.i,1); renderStep(false); }));
+  const bw=qBox.querySelector("#btnWa");
+  if(bw)bw.addEventListener("click",e=>{
+    const i=pendente();   // valida os campos obrigatórios antes de abrir o WhatsApp
+    if(i>=0){ e.preventDefault(); revisando=true; go(i,-1); setTimeout(()=>{ qErr.textContent="Falta completar esta etapa para finalizar o pedido."; },M?800:50); return; }
+    const a=qBox.querySelector("#waAfter"); if(a){ a.hidden=false; if(M)gsap.fromTo(a,{y:16,opacity:0},{y:0,opacity:1,duration:.6,ease:"power3.out"}); } });
+  const fi=qBox.querySelector("#fileIn"),dz=qBox.querySelector("#dz");
+  if(fi){const add=fs=>{[...fs].forEach(f=>{if(!R.arquivos.includes(f.name))R.arquivos.push(f.name)});renderStep(false);};
+    fi.addEventListener("change",()=>add(fi.files));dz.addEventListener("dragover",e=>{e.preventDefault();dz.classList.add("over")});dz.addEventListener("dragleave",()=>dz.classList.remove("over"));dz.addEventListener("drop",e=>{e.preventDefault();add(e.dataTransfer.files)});}
+  const bc=qBox.querySelector("#btnCopy");
+  if(bc)bc.addEventListener("click",()=>{const t=mensagem(),ok=()=>bc.querySelector(".lbl").textContent="Mensagem copiada";try{navigator.clipboard.writeText(t).then(ok,()=>fb(t,ok))}catch(e){fb(t,ok)}});
+  const br=qBox.querySelector("#btnRestart");
+  if(br)br.addEventListener("click",()=>{for(const k in R)delete R[k];R.ambientes=[];R.arquivos=[];revisando=false;go(0,-1);});
+}
+function fb(t,ok){const ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");ok()}catch(e){}ta.remove();}
+function validate(s){
+  if(s.tipo==="escolha"&&!R[s.id])return"Escolha uma opção para continuar.";
+  if(s.tipo==="multi"&&!R.ambientes.length)return"Marque pelo menos um ambiente.";
+  const inp=qBox.querySelector(".field");
+  if(inp){const v=inp.value.trim();R[s.id]=v;
+    if(s.id==="projeto"&&v.length<10)return"Descreva o projeto em uma ou duas frases.";
+    if(s.id==="nome"&&v.split(/\s+/).length<2)return"Digite nome e sobrenome.";
+    if(s.id==="whats"&&v.replace(/\D/g,"").length<10)return"Digite o WhatsApp com DDD, por exemplo (32) 99999-9999.";
+    if(s.id==="email"){if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v))return"Digite um e-mail válido, por exemplo nome@email.com.";R.lgpd=qBox.querySelector("#lgpd").checked;if(!R.lgpd)return"Marque a autorização para podermos entrar em contato.";}
+    if(s.id==="cidade"&&v.length<3)return"Digite a cidade do imóvel.";}
+  return"";
+}
+function go(n,d){
+  dir=d;
+  if(!M){ idx=n; renderStep(false); return; }
+  gsap.to(qBox.children,{x:-40*d,opacity:0,duration:.35,ease:"power2.in",stagger:.02,onComplete:()=>{ idx=n; renderStep(true); gsap.set(qBox.children,{clearProps:"x"}); }});
+}
+function next(){const s=STEPS[idx],e=validate(s);if(e){qErr.textContent=e;if(M)gsap.fromTo(qErr,{x:-8},{x:0,duration:.5,ease:"elastic.out(1,.3)"});return;}
+  if(revisando){ const i=pendente(); if(i<0) revisando=false; go(i>=0?i:STEPS.length-1,1); return; }
+  if(idx<STEPS.length-1)go(idx+1,1);}
+btnNext.addEventListener("click",next);
+btnBack.addEventListener("click",()=>{const inp=qBox.querySelector(".field");if(inp)R[STEPS[idx].id]=inp.value.trim();if(idx>0)go(idx-1,-1);});
+document.addEventListener("click",e=>{const a=e.target.closest("[data-pre]");if(a&&!R.ambientes.includes(a.dataset.pre))R.ambientes.push(a.dataset.pre);});
+
+/* ===== abertura ===== */
+function boot(){
+  const {h,target}=parse();
+  if(!M){ curtain.style.display="none"; swap(h,target); return; }
+  swap(h,target);
+  gsap.timeline()
+    .fromTo("#cLogo",{scale:.86,opacity:0},{scale:1,opacity:1,duration:1.1,ease:"expo.out"})
+    .to("#cBar",{scaleX:1,duration:.9,ease:"power2.inOut"},.1)
+    .to(curtain,{yPercent:-100,duration:1.1,ease:"expo.inOut",onStart:()=>curtain.classList.remove("boot")},"+=.05")
+    .from(".top .wrap > *",{y:-30,opacity:0,duration:1,ease:"power3.out",stagger:.08},"-=.6")
+    .add(()=>{ if(current==="inicio") showCap(si,true); },"-=1.1");
+}
+const wake=sel=>$$(sel).forEach(im=>{ if(im.dataset.srcset){im.srcset=im.dataset.srcset;im.removeAttribute("data-srcset");} if(im.dataset.src){im.src=im.dataset.src;im.removeAttribute("data-src");} });
+window.addEventListener("load",()=>{ if(lenis&&lenis.resize) lenis.resize(); if(M) ScrollTrigger.refresh(); setTimeout(()=>wake("#hero img[data-src]"),300); });
+setTimeout(()=>wake("#hero img[data-src]"),4000);
+
+/* Se o site for atualizado enquanto alguém preenche o formulário, o preenchimento é mantido */
+const hot=window.claude?.hot;
+function start(d){
+  try{ if(d&&d.R&&typeof d.R==="object"){ Object.assign(R,d.R); if(!Array.isArray(R.ambientes))R.ambientes=[]; if(!Array.isArray(R.arquivos))R.arquivos=[]; idx=Math.max(0,Math.min(d.idx|0,STEPS.length-1)); }
+    if(d&&Array.isArray(d.trk)){ trkNome.value=d.trk[0]||""; trkCod.value=d.trk[1]||""; trkLink(); } }catch(e){}
+  boot();
+}
+hot?.snapshot?.(()=>{ const r={...R}, f=qBox.querySelector(".field"); if(f) r[STEPS[idx].id]=f.value.trim(); return {R:r,idx,trk:[trkNome.value,trkCod.value]}; });
+hot?.ready ? hot.ready(start) : start(hot?.data ?? {});
+</script>
+
+</body></html>
+</body>
+</html>
